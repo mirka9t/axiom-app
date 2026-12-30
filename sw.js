@@ -16,6 +16,7 @@ self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(async c=
   for(let i=0;i<REST.length;i+=6){await Promise.all(REST.slice(i,i+6).map(async f=>{if(!(await c.match(f)))await c.add(fresh(f)).catch(()=>{})}));await new Promise(r=>setTimeout(r,60))}}));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE&&x!==BOOKS).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET")return;const u=new URL(r.url),own=u.origin===location.origin;
+  if(own&&u.pathname.startsWith("/__/"))return; /* Google login pages: never from memory */
   /* the server functions and other sites are never cached (Google Fonts are, for offline use) */
   if(own?u.pathname.startsWith("/api/"):!/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname))return;
   /* books: cache first — once a book is opened it can be read offline */

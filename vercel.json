@@ -98,5 +98,11 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/__/:path*",
+      "destination": "https://axiom-370b9.firebaseapp.com/__/:path*"
+    }
   ]
 }
