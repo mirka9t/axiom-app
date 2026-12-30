@@ -1,0 +1,16 @@
+{
+  "name": "axiom-universe",
+  "private": true,
+  "description": "AXIOM — a 3D learning universe (EN / RU / UZ)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node tests/rules.test.cjs && node tests/account.test.cjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "firebase-admin": "^14.7.0",
+    "nodemailer": "^11.4.1"
+  }
+}

@@ -1,0 +1,124 @@
+/* =====================================================================
+   AXIOM — "Refined cosmos" design system (loaded last)
+   One calm, consistent layer over the whole app:
+   · deep-space surfaces with fewer glows and clearer contrast
+   · one type system: Onest for the interface (Latin + Cyrillic, so RU
+     no longer falls back to a different font), Fraunces for display
+     with Lora for Cyrillic headings
+   · one set of shapes: 12 px controls, 16 px tiles, 22 px cards/sheets
+   · hairline borders instead of heavy shadows and glows
+   · the same buttons, inputs, chips, top bar, side bar, tab bar and
+     sheets on every page
+   The accent colour still comes from Settings (--blue / --violet), so
+   every colour below is built from it.
+   ===================================================================== */
+
+/* ---------- tokens ---------- */
+html:root{
+  --ui:"Onest","Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --disp:"Fraunces","Lora",Georgia,serif;
+  --r-xs:8px;--r-s:12px;--r-m:16px;--r-l:22px;--r-xl:28px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+html:root:not([data-theme="light"]){
+  --bg:#060912;--paper:#0f1424;--soft:#151b2d;--line:rgba(150,166,214,.14);--line2:rgba(150,166,214,.24);
+  --ink:#eef1fa;--ink2:#a2acc4;--ink3:#76809a;
+  --glass:rgba(10,14,26,.74);--nx-glass:rgba(10,14,26,.76);--nx-glass2:rgba(14,19,34,.66);
+  --nx-edge:rgba(150,166,214,.13);--nx-edge2:rgba(150,166,214,.24);
+  --sh:0 1px 0 rgba(255,255,255,.04) inset,0 10px 30px -14px rgba(0,0,0,.6);
+  --sh-lift:0 16px 36px -18px rgba(0,0,0,.75);
+  --glow:rgba(244,197,109,.08);
+  --surface-hi:color-mix(in srgb,var(--paper) 86%,#fff 4%);
+}
+html:root[data-theme="light"]{
+  --bg:#f3f4f8;--paper:#ffffff;--soft:#f6f7fb;--line:#e3e6ee;--line2:#d4d9e5;
+  --ink:#111726;--ink2:#566078;--ink3:#7b8499;
+  --sh:0 1px 2px rgba(17,23,38,.05),0 10px 26px -16px rgba(17,23,38,.18);
+  --sh-lift:0 16px 34px -18px rgba(17,23,38,.28);
+  --surface-hi:#fff;
+}
+
+/* ---------- base ---------- */
+html body{font-family:var(--ui);letter-spacing:-.003em;font-feature-settings:"ss01","cv11";-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+html.nx-cosmos body{background:var(--bg)}
+html body :is(h1,h2,h3){font-family:var(--disp);font-weight:600;letter-spacing:-.018em;font-optical-sizing:auto}
+html body h1{line-height:1.08}
+html body :is(h4,h5){letter-spacing:-.01em}
+::selection{background:color-mix(in srgb,var(--blue) 36%,transparent)}
+html body :is(button,a,input,select,textarea,[tabindex]):focus-visible{outline:2px solid color-mix(in srgb,var(--blue) 85%,white);outline-offset:2px}
+.mainc{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 18%,transparent) transparent}
+.mainc::-webkit-scrollbar{width:10px}
+.mainc::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--ink) 16%,transparent);border-radius:10px;border:3px solid transparent;background-clip:padding-box}
+
+/* the sky behind content pages: present, but quiet (full strength on the universe map) */
+html.nx-cosmos body:not(.u-on):not(.q-hubon) #nxCosmos{opacity:.5;filter:saturate(.8)}
+html.nx-cosmos body:not(.u-on):not(.q-hubon)::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(120% 80% at 50% 0%,transparent 40%,color-mix(in srgb,var(--bg) 55%,transparent) 100%)}
+html[data-theme="light"].nx-cosmos body:not(.u-on):not(.q-hubon)::before{display:none}
+
+/* ---------- top bar ---------- */
+html body .topbar{min-height:64px;border-bottom:1px solid var(--line)}
+html.nx-cosmos body .topbar{background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);border-bottom:1px solid var(--line)}
+html body .tb-title{font-family:var(--disp);font-weight:600;letter-spacing:-.015em}
+html body .tb-btn{border-radius:var(--r-s);border:1px solid var(--line);background:color-mix(in srgb,var(--paper) 70%,transparent);color:var(--ink2);transition:background .2s,color .2s,border-color .2s}
+@media (hover:hover){html body .tb-btn:hover{color:var(--ink);border-color:var(--line2);background:var(--paper)}}
+
+/* ---------- side bar ---------- */
+html.nx-cosmos body .side{background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(20px) saturate(1.2);backdrop-filter:blur(20px) saturate(1.2);border-right:1px solid var(--line)}
+html body .snav a{position:relative;border-radius:var(--r-s);font-weight:550;font-size:14.5px;color:var(--ink2);transition:background .18s,color .18s}
+@media (hover:hover){html body .snav a:hover{background:color-mix(in srgb,var(--ink) 5%,transparent);color:var(--ink)}}
+html body .snav a.on{background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--ink)}
+html body .snav a.on::before{content:"";position:absolute;left:-14px;top:9px;bottom:9px;width:3px;border-radius:0 3px 3px 0;background:var(--blue)}
+html body .ngrp-h{font-size:11px;font-weight:700;letter-spacing:.11em;color:var(--ink3)}
+
+/* ---------- buttons ---------- */
+html body .btn{min-height:44px;border-radius:var(--r-s);font-weight:600;letter-spacing:-.005em;border:1px solid var(--line2);background:color-mix(in srgb,var(--paper) 80%,transparent);color:var(--ink)}
+html body .btn.sm{min-height:36px;border-radius:10px}
+html body .btn.ghost{background:transparent}
+@media (hover:hover){html body .btn:not(.pri):hover{border-color:color-mix(in srgb,var(--blue) 45%,var(--line2));background:var(--paper)}}
+html body .btn.pri{border:0;color:#fff;background:linear-gradient(180deg,color-mix(in srgb,var(--blue) 88%,#fff 12%),var(--blue));
+  box-shadow:0 1px 0 rgba(255,255,255,.22) inset,0 10px 22px -12px color-mix(in srgb,var(--blue) 85%,transparent)}
+@media (hover:hover){html body .btn.pri:hover{filter:brightness(1.06);transform:translateY(-1px)}}
+html body .btn:active{transform:scale(.98)}
+html body .btn[disabled],html body .btn.disabled{opacity:.5;filter:saturate(.6);transform:none}
+
+/* ---------- inputs ---------- */
+html body :is(input[type=text],input[type=search],input[type=email],input[type=password],input[type=number],input[type=tel],input:not([type]),textarea,select):not(.axr-range):not(:where(.srch,.axl-search,.axr) *){
+  border-radius:var(--r-s);border:1px solid var(--line2);background:color-mix(in srgb,var(--soft) 80%,transparent);color:var(--ink);font-family:var(--ui);transition:border-color .18s,box-shadow .18s}
+html body :is(input[type=text],input[type=search],input[type=email],input[type=password],input[type=number],input[type=tel],input:not([type]),textarea,select):not(.axr-range):not(:where(.srch,.axl-search,.axr) *):focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 18%,transparent)}
+html body .srch{border-radius:var(--r-s);border:1px solid var(--line2);background:color-mix(in srgb,var(--soft) 80%,transparent);transition:border-color .18s,box-shadow .18s}
+html body .srch:focus-within{border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 18%,transparent)}
+html body .srch input,html body .srch input:focus-visible{border:0;background:none;box-shadow:none;outline:none}
+html body ::placeholder{color:var(--ink3);opacity:1}
+
+/* ---------- chips and pills ---------- */
+html body .pill{border:1px solid var(--line);background:color-mix(in srgb,var(--paper) 78%,transparent);font-weight:600}
+
+/* ---------- cards: one surface, one hairline, a lit top edge ---------- */
+html body :is(.card,.ucard,.stc,.axh-c,.cstep,.qa-i,.ie-big,.ie-pl,.ie-area,.ie-acard,.axi-bubble,.bdg,.axl-today,.axl-tbk,.lvstrip){border-color:var(--line);box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 5%,transparent),var(--sh)}
+html[data-theme="light"] body :is(.card,.ucard,.stc,.axh-c,.cstep,.qa-i,.ie-big,.ie-pl,.ie-area,.ie-acard,.axi-bubble,.bdg,.axl-today,.axl-tbk,.lvstrip){box-shadow:var(--sh)}
+html body .card{border-radius:var(--r-l)}
+@media (hover:hover){html body :is(.cstep,.qa-i,.ie-big,.ie-pl,.axl-tbk,.crc):hover{border-color:var(--line2)}}
+html body .cstep.cur{border-color:color-mix(in srgb,var(--blue) 70%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 14%,transparent),var(--sh)}
+
+/* ---------- sheets and dialogs ---------- */
+html body .modal{background:color-mix(in srgb,#02040a 58%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+html body .mbox{border-radius:var(--r-xl);border:1px solid var(--line2);background:var(--paper);box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+html[data-theme="light"] body .mbox{box-shadow:0 40px 90px -30px rgba(17,23,38,.35)}
+html body .mbox h2{font-size:24px}
+html body .msheet a{border-radius:var(--r-m)}
+html body .toast{border-radius:14px;border:1px solid var(--line2);background:color-mix(in srgb,var(--paper) 92%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+
+/* ---------- phone tab bar ---------- */
+.ax-phone .tabbar.mt-bar{background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4);border-top:1px solid var(--line)}
+.ax-phone .tabbar.mt-bar>a,.ax-phone .tabbar.mt-bar>button{position:relative;color:var(--ink3);font-weight:600;letter-spacing:-.005em}
+.ax-phone .tabbar.mt-bar>a.on,.ax-phone .tabbar.mt-bar>button.on:not(.mt-axi){color:var(--ink)}
+.ax-phone .tabbar.mt-bar>a.on .ic{color:var(--blue)}
+.ax-phone .tabbar.mt-bar>a.on::before{content:"";position:absolute;top:2px;left:50%;width:44px;height:30px;transform:translateX(-50%);border-radius:999px;background:color-mix(in srgb,var(--blue) 16%,transparent);z-index:-1}
+.ax-phone .tabbar.mt-bar>a::after{display:none}
+
+/* ---------- page headers ---------- */
+html body .pg-h h1{letter-spacing:-.022em}
+html body .pg-h p{color:var(--ink2)}
+
+@media (prefers-reduced-motion:reduce){html body .btn,html body .btn.pri{transition:none;transform:none!important}}

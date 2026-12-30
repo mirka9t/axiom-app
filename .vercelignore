@@ -1,0 +1,9 @@
+.env
+.env.*
+tools
+tests
+docs
+firebase
+firebase.json
+*.md
+.vscode

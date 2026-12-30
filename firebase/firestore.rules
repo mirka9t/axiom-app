@@ -1,0 +1,210 @@
+rules_version = '2';
+
+// AXIOM — who may read and change what.
+// This whole file goes into: Firebase console → Databases & Storage →
+// Firestore → Rules → Publish. The app cannot get around these rules: they
+// run on Google's side, for every single read and write.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- who is asking ----------
+
+    function signedIn() {
+      return request.auth != null;
+    }
+    // The owner is always an administrator, and the only one who chooses
+    // other administrators. There are two ways to be the owner:
+    //   1. The panel login (admin@panel.axiom). Its document in "admins"
+    //      has the field  owner = true. Only the Firebase console can write
+    //      that field, the app cannot.
+    //   2. The Google account with the e-mail on the next line, once Google
+    //      has confirmed it. It is the spare key if the password is lost.
+    function ownerEmail() {
+      return 'mirkamamatkarimov@gmail.com';
+    }
+    function ownerMark() {
+      return exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.get('owner', false) == true;
+    }
+    function isOwner() {
+      return signedIn()
+        && ((request.auth.token.get('email', '') == ownerEmail()
+             && request.auth.token.get('email_verified', false) == true)
+            || ownerMark());
+    }
+    function isAdmin() {
+      return signedIn()
+        && (isOwner() || exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    // the student's own card
+    function card() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    // e-mail or phone is confirmed, or an administrator vouched for the account
+    function confirmed() {
+      return request.auth.token.get('email_verified', false) == true
+        || request.auth.token.get('phone_number', '') != ''
+        || card().get('trusted', false) == true;
+    }
+    // confirmed and not blocked
+    function inGoodStanding() {
+      return signedIn() && card().get('blocked', false) == false && confirmed();
+    }
+    // the switch in the admin panel: AXIOM is free for everyone
+    function freeForAll() {
+      return exists(/databases/$(database)/documents/settings/public)
+        && get(/databases/$(database)/documents/settings/public).data.get('access', '') == 'free';
+    }
+    // an administrator opened access, and the time has not run out
+    function hasAccess() {
+      return inGoodStanding()
+        && ((card().get('until', null) is timestamp && card().until > request.time) || freeForAll());
+    }
+
+    // ---------- student cards ----------
+
+    // what a student may write about themselves when the card is made
+    function newCard() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['name', 'email', 'phone', 'photo', 'lang', 'at', 'seen', 'src', 'ver', 'code',
+                               'st', 'now', 'dev', 'blocked', 'until', 'trusted', 'pay', 'terms'])
+        && d.blocked == false && d.trusted == false && d.until == null && d.pay == 'none'
+        && d.at == request.time
+        && d.email == request.auth.token.get('email', '')
+        && d.phone == request.auth.token.get('phone_number', '')
+        && smallCard(d);
+    }
+    // sizes: a card is read by administrators, so it has to stay small
+    function smallCard(d) {
+      return d.name is string && d.name.size() <= 80
+        && (d.get('photo', '') == '' || (d.photo is string && d.photo.size() <= 600 && d.photo.matches('^https://[a-z0-9.-]+[.]googleusercontent[.]com/.*$')))
+        && d.get('dev', '') is string && d.get('dev', '').size() <= 80
+        && d.get('lang', '') is string && d.get('lang', '').size() <= 5
+        && d.get('terms', '') is string && d.get('terms', '').size() <= 12
+        && d.get('now', {}) is map && d.get('now', {}).keys().hasOnly(['p', 't', 'at'])
+        && d.get('now', {}).get('p', '').size() <= 200 && d.get('now', {}).get('t', '').size() <= 200
+        && d.get('st', {}) is map
+        && d.get('st', {}).keys().hasOnly(['xp', 'lv', 'l', 'a', 'c', 'q', 'b', 's', 'g', 'w', 'sub'])
+        && d.get('st', {}).get('w', {}).size() <= 20 && d.get('st', {}).get('sub', {}).size() <= 80;
+    }
+    // what a student may change later: never access, blocking or trust
+    function ownChange() {
+      let d = request.resource.data;
+      return d.diff(resource.data).affectedKeys().hasOnly(
+               ['name', 'photo', 'lang', 'seen', 'ver', 'st', 'now', 'dev', 'noteSeen', 'pay', 'lastPay'])
+        && smallCard(d)
+        && d.seen == request.time
+        && (d.pay == resource.data.pay || (d.pay == 'pending' && d.lastPay == request.time))
+        && (d.get('lastPay', null) == resource.data.get('lastPay', null) || d.lastPay == request.time);
+    }
+
+    match /users/{uid} {
+      allow get: if isSelf(uid) || isAdmin();
+      allow list: if isAdmin();
+      allow create: if isAdmin() || (isSelf(uid) && newCard());
+      allow update: if isAdmin() || (isSelf(uid) && resource.data.blocked == false && ownChange());
+      allow delete: if isAdmin();
+
+      // one document per day: what was opened, answered, finished
+      match /days/{day} {
+        allow read: if isSelf(uid) || isAdmin();
+        allow create, update: if isSelf(uid) && hasAccess()
+          && day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+          && request.resource.data.keys().hasOnly(['a', 'c', 'l', 'm', 'q', 'b', 'by', 'ev', 'at'])
+          && request.resource.data.at == request.time;
+        allow delete: if isAdmin();
+      }
+    }
+
+    // ---------- saved progress ----------
+
+    match /progress/{uid} {
+      allow get: if isSelf(uid) || isAdmin();
+      allow list: if false;
+      allow create, update: if isSelf(uid) && (isAdmin() || hasAccess())
+        && request.resource.data.keys().hasOnly(['z', 'n', 'v', 'at', 'src'])
+        && request.resource.data.at == request.time;
+      allow delete: if isAdmin();
+    }
+
+    // ---------- payments and receipts ----------
+
+    match /payments/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      // a student may only add a new, unchecked payment of their own, one every two minutes
+      allow create: if isAdmin() || (inGoodStanding()
+        && id.matches('^[A-Za-z0-9]{12,40}$')
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'email', 'code', 'kind', 'days', 'amount', 'promo', 'note', 'status', 'at'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.at == request.time
+        && request.resource.data.amount is int
+        && request.resource.data.amount >= 1000 && request.resource.data.amount <= 100000000
+        && request.resource.data.days is int
+        && request.resource.data.days >= 0 && request.resource.data.days <= 3660
+        && request.resource.data.kind is string && request.resource.data.kind.size() <= 12
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80
+        && request.resource.data.email is string && request.resource.data.email.size() <= 200
+        && request.resource.data.code is string && request.resource.data.code.size() <= 12
+        && request.resource.data.promo is string && request.resource.data.promo.size() <= 40
+        && request.resource.data.note is string && request.resource.data.note.size() <= 300
+        && (card().get('lastPay', null) == null || request.time > card().lastPay + duration.value(2, 'm'))
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.lastPay == request.time);
+      allow update, delete: if isAdmin();
+    }
+    match /receipts/{id} {
+      allow get: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow list: if false;
+      // the picture travels together with its payment, never alone
+      allow create: if inGoodStanding()
+        && request.resource.data.keys().hasOnly(['uid', 'type', 'b'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.type in ['image/jpeg', 'image/png', 'image/webp', 'application/pdf']
+        && !exists(/databases/$(database)/documents/payments/$(id))
+        && getAfter(/databases/$(database)/documents/payments/$(id)).data.uid == request.auth.uid;
+      allow update: if false;
+      allow delete: if isAdmin();
+    }
+
+    // ---------- administration ----------
+
+    match /admins/{uid} {
+      allow get: if isSelf(uid) || isAdmin();
+      allow list: if isAdmin();
+      // only the owner chooses administrators, and the owner's mark can be
+      // neither given nor taken from inside the app
+      allow create: if isOwner() && request.resource.data.get('owner', false) == false;
+      allow update: if isOwner()
+        && request.resource.data.get('owner', false) == resource.data.get('owner', false);
+      allow delete: if isOwner() && !isSelf(uid) && resource.data.get('owner', false) == false;
+    }
+    // private notes about a student, for administrators only
+    match /adminnotes/{uid} {
+      allow read, write: if isAdmin();
+    }
+    // prices, payment card, announcement: everyone reads, administrators write
+    match /settings/public {
+      allow get: if true;
+      allow write: if isAdmin();
+    }
+    match /settings/private {
+      allow read, write: if isAdmin();
+    }
+    // the action log can be added to and read, never edited or erased
+    match /adminlog/{id} {
+      allow read: if isAdmin();
+      allow create: if isAdmin()
+        && request.resource.data.by == request.auth.uid
+        && request.resource.data.at == request.time;
+      allow update, delete: if false;
+    }
+    // login codes: only the server (api/account.js) can touch them
+    match /codes/{id} {
+      allow read, write: if false;
+    }
+  }
+}

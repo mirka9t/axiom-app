@@ -1,0 +1,4619 @@
+{
+"persuasion": {
+"secs": 24,
+"toc": 24,
+"imgs": 0,
+"imgKB": 0,
+"words": 83304,
+"raw": 475399,
+"gz": 166710,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Chapter I.",
+"Chapter II.",
+"Chapter III.",
+"Chapter IV."
+],
+"notes": 0
+},
+"wuthering-heights": {
+"secs": 34,
+"toc": 34,
+"imgs": 0,
+"imgKB": 0,
+"words": 116041,
+"raw": 674172,
+"gz": 256808,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Chapter I",
+"Chapter II",
+"Chapter III",
+"Chapter IV"
+],
+"notes": 0
+},
+"sense-and-sensibility": {
+"secs": 50,
+"toc": 52,
+"imgs": 0,
+"imgKB": 0,
+"words": 118863,
+"raw": 692655,
+"gz": 239236,
+"start": [
+0,
+1
+],
+"sec": 0.3,
+"toc0": [
+"(1811)",
+"Chapter I.",
+"Chapter II.",
+"Chapter III."
+],
+"notes": 0
+},
+"emma": {
+"secs": 55,
+"toc": 58,
+"imgs": 0,
+"imgKB": 0,
+"words": 157557,
+"raw": 912526,
+"gz": 317395,
+"start": [
+0,
+1
+],
+"sec": 0.3,
+"toc0": [
+"Volume I",
+"Chapter I",
+"Chapter II",
+"Chapter III"
+],
+"notes": 0
+},
+"pride-and-prejudice": {
+"secs": 62,
+"toc": 62,
+"imgs": 0,
+"imgKB": 0,
+"words": 126090,
+"raw": 735987,
+"gz": 254327,
+"start": [
+1,
+0
+],
+"sec": 0.4,
+"toc0": [
+"Preface.",
+"Chapter I.",
+"Chapter II.",
+"Chapter III."
+],
+"notes": 0
+},
+"a-christmas-carol": {
+"secs": 5,
+"toc": 23,
+"imgs": 0,
+"imgKB": 0,
+"words": 28631,
+"raw": 168196,
+"gz": 62803,
+"start": [
+0,
+16
+],
+"sec": 0.2,
+"toc0": [
+"There are several editions of this ebook in the Project Gutenberg collection. Various characteristics of each ebook are listed to aid in sel",
+"A Christmas Carol",
+"In Prose",
+"Being"
+],
+"notes": 0
+},
+"jane-eyre": {
+"secs": 39,
+"toc": 40,
+"imgs": 0,
+"imgKB": 0,
+"words": 185317,
+"raw": 1067178,
+"gz": 408194,
+"start": [
+1,
+5
+],
+"sec": 0.6,
+"toc0": [
+"Preface",
+"Note to the Third Edition",
+"Chapter I",
+"Chapter II"
+],
+"notes": 0
+},
+"the-scarlet-letter": {
+"secs": 25,
+"toc": 27,
+"imgs": 0,
+"imgKB": 0,
+"words": 82923,
+"raw": 490286,
+"gz": 184095,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"The Custom-house",
+"Introductory to “The Scarlet Letter”",
+"The Scarlet Letter",
+"I. the Prison Door"
+],
+"notes": 0
+},
+"great-expectations": {
+"secs": 59,
+"toc": 61,
+"imgs": 0,
+"imgKB": 0,
+"words": 184541,
+"raw": 1040642,
+"gz": 375443,
+"start": [
+0,
+1
+],
+"sec": 0.6,
+"toc0": [
+"[1867 Edition]",
+"Chapter I.",
+"Chapter II.",
+"Chapter III."
+],
+"notes": 0
+},
+"a-tale-of-two-cities": {
+"secs": 45,
+"toc": 48,
+"imgs": 0,
+"imgKB": 0,
+"words": 135704,
+"raw": 789624,
+"gz": 284649,
+"start": null,
+"sec": 0.5,
+"toc0": [
+"Book the First—Recalled to Life",
+"CHAPTER I. The Period",
+"CHAPTER II. The Mail",
+"CHAPTER III. The Night Shadows"
+],
+"notes": 0
+},
+"oliver-twist": {
+"secs": 53,
+"toc": 55,
+"imgs": 0,
+"imgKB": 0,
+"words": 157225,
+"raw": 937689,
+"gz": 339135,
+"start": [
+0,
+2
+],
+"sec": 0.6,
+"toc0": [
+"The Parish Boy’s Progress",
+"by Charles Dickens",
+"Chapter I. Treats of the Place Where Oliver Twist Was Born and of the Circumstances Attending His Birth",
+"Chapter II. Treats of Oliver Twist’s Growth, Education, and Board"
+],
+"notes": 0
+},
+"frankenstein": {
+"secs": 28,
+"toc": 29,
+"imgs": 0,
+"imgKB": 0,
+"words": 75000,
+"raw": 426611,
+"gz": 155724,
+"start": [
+0,
+1
+],
+"sec": 0.2,
+"toc0": [
+"or, the Modern Prometheus",
+"Letter 1",
+"Letter 2",
+"Letter 3"
+],
+"notes": 0
+},
+"moby-dick": {
+"secs": 135,
+"toc": 143,
+"imgs": 0,
+"imgKB": 0,
+"words": 212504,
+"raw": 1253781,
+"gz": 487935,
+"start": [
+2,
+0
+],
+"sec": 0.7,
+"toc0": [
+"Etymology.",
+"(Supplied by a Late Consumptive Usher to a Grammar School.)",
+"EXTRACTS. (Supplied by a Sub-Sub-Librarian).",
+"Extracts."
+],
+"notes": 0
+},
+"tom-sawyer": {
+"secs": 35,
+"toc": 36,
+"imgs": 0,
+"imgKB": 0,
+"words": 70036,
+"raw": 411233,
+"gz": 151897,
+"start": [
+0,
+6
+],
+"sec": 0.4,
+"toc0": [
+"Preface",
+"Chapter I",
+"Chapter II",
+"Chapter III"
+],
+"notes": 1
+},
+"the-picture-of-dorian-gray": {
+"secs": 21,
+"toc": 21,
+"imgs": 0,
+"imgKB": 0,
+"words": 78976,
+"raw": 446216,
+"gz": 161735,
+"start": [
+1,
+0
+],
+"sec": 0.3,
+"toc0": [
+"The Preface",
+"Chapter I.",
+"Chapter II.",
+"Chapter III."
+],
+"notes": 0
+},
+"huckleberry-finn": {
+"secs": 43,
+"toc": 44,
+"imgs": 0,
+"imgKB": 0,
+"words": 110307,
+"raw": 600803,
+"gz": 208457,
+"start": [
+0,
+5
+],
+"sec": 0.5,
+"toc0": [
+"Huckleberry Finn",
+"Chapter I.",
+"Chapter II.",
+"Chapter III."
+],
+"notes": 0
+},
+"dracula": {
+"secs": 28,
+"toc": 29,
+"imgs": 0,
+"imgKB": 0,
+"words": 161039,
+"raw": 865345,
+"gz": 317340,
+"start": [
+0,
+5
+],
+"sec": 0.5,
+"toc0": [
+"D r a c u l a",
+"Chapter I   Jonathan Harker’s Journal",
+"CHAPTER II   JONATHAN HARKER’S JOURNAL— continued",
+"CHAPTER III   JONATHAN HARKER’S JOURNAL— continued"
+],
+"notes": 0
+},
+"david-copperfield": {
+"secs": 66,
+"toc": 67,
+"imgs": 0,
+"imgKB": 0,
+"words": 354488,
+"raw": 2014213,
+"gz": 723980,
+"start": [
+2,
+1
+],
+"sec": 1.2,
+"toc0": [
+"Preface to 1850 Edition",
+"Preface to the Charles Dickens Edition",
+"The Personal History and Experience of David Copperfield the Younger",
+"Chapter 1. I Am Born"
+],
+"notes": 0
+},
+"madame-bovary": {
+"secs": 35,
+"toc": 39,
+"imgs": 0,
+"imgKB": 0,
+"words": 115457,
+"raw": 677730,
+"gz": 255523,
+"start": [
+0,
+1
+],
+"sec": 0.7,
+"toc0": [
+"Madame Bovary",
+"Part I",
+"Chapter One",
+"Chapter Two"
+],
+"notes": 24
+},
+"notre-dame-de-paris": {
+"secs": 60,
+"toc": 76,
+"imgs": 0,
+"imgKB": 0,
+"words": 183149,
+"raw": 1092968,
+"gz": 402808,
+"start": [
+1,
+1
+],
+"sec": 0.9,
+"toc0": [
+"Also known as:",
+"The Hunchback of Notre Dame",
+"Preface.",
+"Volume I."
+],
+"notes": 0
+},
+"dubliners": {
+"secs": 15,
+"toc": 15,
+"imgs": 0,
+"imgKB": 0,
+"words": 67605,
+"raw": 388301,
+"gz": 139930,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"The Sisters",
+"An Encounter",
+"Araby",
+"Eveline"
+],
+"notes": 0
+},
+"a-portrait-of-the-artist": {
+"secs": 7,
+"toc": 5,
+"imgs": 0,
+"imgKB": 0,
+"words": 84854,
+"raw": 479639,
+"gz": 172705,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Chapter I",
+"Chapter II",
+"Chapter III",
+"Chapter IV"
+],
+"notes": 0
+},
+"the-great-gatsby": {
+"secs": 9,
+"toc": 9,
+"imgs": 0,
+"imgKB": 0,
+"words": 48152,
+"raw": 287069,
+"gz": 106527,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"I",
+"II",
+"III",
+"IV"
+],
+"notes": 0
+},
+"mrs-dalloway": {
+"secs": 4,
+"toc": 0,
+"imgs": 0,
+"imgKB": 0,
+"words": 63465,
+"raw": 367692,
+"gz": 137380,
+"start": null,
+"sec": 0.2,
+"toc0": [],
+"notes": 0
+},
+"the-three-musketeers": {
+"secs": 69,
+"toc": 70,
+"imgs": 0,
+"imgKB": 0,
+"words": 229202,
+"raw": 1381849,
+"gz": 470985,
+"start": [
+1,
+1
+],
+"sec": 1.3,
+"toc0": [
+"Author’s Preface",
+"The Three Musketeers",
+"Chapter I. THE THREE PRESENTS OF D’ARTAGNAN THE ELDER",
+"Chapter II. THE ANTECHAMBER OF M. DE TRÉVILLE"
+],
+"notes": 0
+},
+"heart-of-darkness": {
+"secs": 3,
+"toc": 3,
+"imgs": 0,
+"imgKB": 0,
+"words": 37917,
+"raw": 215126,
+"gz": 82802,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"I",
+"II",
+"III"
+],
+"notes": 0
+},
+"don-quixote": {
+"secs": 136,
+"toc": 148,
+"imgs": 0,
+"imgKB": 0,
+"words": 424090,
+"raw": 2367456,
+"gz": 841871,
+"start": [
+8,
+4
+],
+"sec": 1.3,
+"toc0": [
+"Ebook Editor’s Note",
+"Introduction",
+"Prefaratory",
+"Cervantes"
+],
+"notes": 0
+},
+"gullivers-travels": {
+"secs": 41,
+"toc": 45,
+"imgs": 0,
+"imgKB": 0,
+"words": 105095,
+"raw": 591409,
+"gz": 211472,
+"start": [
+2,
+0
+],
+"sec": 0.2,
+"toc0": [
+"The Publisher to the Reader.",
+"A Letter from Captain Gulliver to His Cousin Sympson.",
+"Part I. a Voyage to Lilliput.",
+"Chapter I."
+],
+"notes": 7
+},
+"robinson-crusoe": {
+"secs": 20,
+"toc": 20,
+"imgs": 0,
+"imgKB": 0,
+"words": 120838,
+"raw": 628488,
+"gz": 216276,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Chapter I. Start in Life",
+"Chapter II. Slavery and Escape",
+"Chapter III. Wrecked on a Desert Island",
+"Chapter IV. First Weeks on the Island"
+],
+"notes": 0
+},
+"tess-of-the-durbervilles": {
+"secs": 60,
+"toc": 75,
+"imgs": 0,
+"imgKB": 0,
+"words": 149921,
+"raw": 876577,
+"gz": 329939,
+"start": null,
+"sec": 0.5,
+"toc0": [
+"Faithfully presented by",
+"Explanatory Note to the First Edition",
+"Author’s Preface to the Fifth and Later Editions",
+"Phase the First: The Maiden"
+],
+"notes": 0
+},
+"the-age-of-innocence": {
+"secs": 35,
+"toc": 39,
+"imgs": 0,
+"imgKB": 0,
+"words": 101446,
+"raw": 595065,
+"gz": 222584,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Book I",
+"Book II",
+"Book I",
+"I."
+],
+"notes": 0
+},
+"middlemarch": {
+"secs": 88,
+"toc": 99,
+"imgs": 0,
+"imgKB": 0,
+"words": 316331,
+"raw": 1846050,
+"gz": 670510,
+"start": [
+1,
+0
+],
+"sec": 0.8,
+"toc0": [
+"New York and Boston H. M. Caldwell Company Publishers",
+"To my dear Husband, George Henry Lewes, in this nineteenth year of our blessed union.",
+"Prelude.",
+"Book I. Miss Brooke."
+],
+"notes": 0
+},
+"candide": {
+"secs": 32,
+"toc": 71,
+"imgs": 0,
+"imgKB": 0,
+"words": 34006,
+"raw": 211503,
+"gz": 78385,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Transcriber's Note:",
+"The Modern Library",
+"Of the World's Best Books",
+"Candide by Voltaire"
+],
+"notes": 35
+},
+"uncle-toms-cabin": {
+"secs": 45,
+"toc": 47,
+"imgs": 0,
+"imgKB": 0,
+"words": 180273,
+"raw": 1061188,
+"gz": 390416,
+"start": [
+0,
+1
+],
+"sec": 0.7,
+"toc0": [
+"Volume I",
+"CHAPTER I In Which the Reader Is Introduced to a Man of Humanity",
+"CHAPTER II The Mother",
+"CHAPTER III The Husband and Father"
+],
+"notes": 0
+},
+"les-miserables": {
+"secs": 364,
+"toc": 422,
+"imgs": 0,
+"imgKB": 0,
+"words": 562737,
+"raw": 3351790,
+"gz": 1228035,
+"start": [
+0,
+6
+],
+"sec": 2.4,
+"toc0": [
+"Thomas Y. Crowell & Co. No. 13, Astor Place New York Copyright 1887",
+"Les Misérables",
+"Preface",
+"Volume I Fantine"
+],
+"notes": 0
+},
+"ethan-frome": {
+"secs": 10,
+"toc": 10,
+"imgs": 0,
+"imgKB": 0,
+"words": 34721,
+"raw": 196923,
+"gz": 72484,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Ethan Frome",
+"I",
+"II",
+"III"
+],
+"notes": 0
+},
+"the-awakening": {
+"secs": 50,
+"toc": 54,
+"imgs": 0,
+"imgKB": 0,
+"words": 64033,
+"raw": 374087,
+"gz": 135877,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"The Awakening",
+"I",
+"II",
+"III"
+],
+"notes": 0
+},
+"the-turn-of-the-screw": {
+"secs": 25,
+"toc": 25,
+"imgs": 0,
+"imgKB": 0,
+"words": 42337,
+"raw": 240461,
+"gz": 87977,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"The Turn of the Screw",
+"I",
+"II",
+"III"
+],
+"notes": 0
+},
+"the-yellow-wallpaper": {
+"secs": 1,
+"toc": 0,
+"imgs": 0,
+"imgKB": 0,
+"words": 6083,
+"raw": 33473,
+"gz": 12932,
+"start": null,
+"sec": 0.0,
+"toc0": [],
+"notes": 0
+},
+"notes-from-underground": {
+"secs": 21,
+"toc": 25,
+"imgs": 0,
+"imgKB": 0,
+"words": 43958,
+"raw": 245357,
+"gz": 88166,
+"start": [
+0,
+2
+],
+"sec": 0.1,
+"toc0": [
+"Notes from the Underground",
+"Notes from the Underground[*] a Novel",
+"PART I Underground",
+"I"
+],
+"notes": 0
+},
+"little-women": {
+"secs": 47,
+"toc": 49,
+"imgs": 0,
+"imgKB": 0,
+"words": 185956,
+"raw": 1055830,
+"gz": 391485,
+"start": null,
+"sec": 0.8,
+"toc0": [
+"Part 1",
+"Chapter One Playing Pilgrims",
+"Chapter Two a Merry Christmas",
+"Chapter Three the Laurence Boy"
+],
+"notes": 0
+},
+"vanity-fair": {
+"secs": 68,
+"toc": 135,
+"imgs": 0,
+"imgKB": 0,
+"words": 301928,
+"raw": 1738401,
+"gz": 657544,
+"start": [
+1,
+0
+],
+"sec": 0.9,
+"toc0": [
+"Before the Curtain",
+"Chapter I",
+"Chiswick Mall",
+"Chapter II"
+],
+"notes": 0
+},
+"crime-and-punishment": {
+"secs": 42,
+"toc": 50,
+"imgs": 0,
+"imgKB": 0,
+"words": 203587,
+"raw": 1182509,
+"gz": 415870,
+"start": [
+1,
+1
+],
+"sec": 0.6,
+"toc0": [
+"Translator’s Preface",
+"Crime and Punishment",
+"Part I",
+"Chapter I"
+],
+"notes": 0
+},
+"white-nights": {
+"secs": 8,
+"toc": 0,
+"imgs": 0,
+"imgKB": 0,
+"words": 118414,
+"raw": 663448,
+"gz": 236755,
+"start": null,
+"sec": 0.3,
+"toc0": [],
+"notes": 1
+},
+"the-idiot": {
+"secs": 50,
+"toc": 54,
+"imgs": 0,
+"imgKB": 0,
+"words": 241758,
+"raw": 1411238,
+"gz": 496683,
+"start": null,
+"sec": 0.9,
+"toc0": [
+"Part I",
+"I.",
+"II.",
+"III."
+],
+"notes": 0
+},
+"fathers-and-sons": {
+"secs": 5,
+"toc": 33,
+"imgs": 0,
+"imgKB": 0,
+"words": 79445,
+"raw": 479176,
+"gz": 179010,
+"start": null,
+"sec": 0.6,
+"toc0": [
+"Ivan S. Turgenev",
+"London &Amp; Toronto",
+"Published by J.m. Dent &Amp; Sons Ltd &Amp; in New York",
+"1921"
+],
+"notes": 41
+},
+"the-brothers-karamazov": {
+"secs": 96,
+"toc": 113,
+"imgs": 0,
+"imgKB": 0,
+"words": 350267,
+"raw": 2017845,
+"gz": 706874,
+"start": null,
+"sec": 1.4,
+"toc0": [
+"Part I",
+"Book I. The History Of A Family",
+"Chapter I. Fyodor Pavlovitch Karamazov",
+"Chapter II. He Gets Rid Of His Eldest Son"
+],
+"notes": 9
+},
+"the-count-of-monte-cristo": {
+"secs": 117,
+"toc": 122,
+"imgs": 0,
+"imgKB": 0,
+"words": 459901,
+"raw": 2777975,
+"gz": 969628,
+"start": [
+0,
+1
+],
+"sec": 3.8,
+"toc0": [
+"Volume One",
+"Chapter 1. Marseilles—The Arrival",
+"Chapter 2. Father and Son",
+"Chapter 3. The Catalans"
+],
+"notes": 30
+},
+"the-inspector-general": {
+"secs": 8,
+"toc": 13,
+"imgs": 0,
+"imgKB": 0,
+"words": 29363,
+"raw": 174274,
+"gz": 62533,
+"start": [
+2,
+1
+],
+"sec": 0.1,
+"toc0": [
+"Introduction",
+"Characters of the Play",
+"Characters and Costumes",
+"Directions for Actors"
+],
+"notes": 0
+},
+"taras-bulba": {
+"secs": 24,
+"toc": 32,
+"imgs": 0,
+"imgKB": 0,
+"words": 105509,
+"raw": 612524,
+"gz": 224094,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Chapter I",
+"Chapter II",
+"Chapter III",
+"Chapter IV"
+],
+"notes": 0
+},
+"dead-souls": {
+"secs": 17,
+"toc": 20,
+"imgs": 0,
+"imgKB": 0,
+"words": 139547,
+"raw": 820376,
+"gz": 302943,
+"start": [
+1,
+0
+],
+"sec": 0.4,
+"toc0": [
+"Preparer’s Note",
+"Author’s Preface to the First Portion of This Work",
+"Second Edition published in 1846",
+"Part I"
+],
+"notes": 0
+},
+"first-love": {
+"secs": 56,
+"toc": 68,
+"imgs": 0,
+"imgKB": 0,
+"words": 75246,
+"raw": 471239,
+"gz": 170310,
+"start": null,
+"sec": 0.9,
+"toc0": [
+"Preface",
+"First Love   (1860)",
+"I",
+"II"
+],
+"notes": 46
+},
+"a-hero-of-our-time": {
+"secs": 35,
+"toc": 45,
+"imgs": 0,
+"imgKB": 0,
+"words": 58448,
+"raw": 342304,
+"gz": 125564,
+"start": [
+0,
+5
+],
+"sec": 0.2,
+"toc0": [
+"Foreword",
+"Book I Bela",
+"The Heart of a Russian",
+"Chapter I"
+],
+"notes": 0
+},
+"the-lady-with-the-dog": {
+"secs": 41,
+"toc": 45,
+"imgs": 0,
+"imgKB": 0,
+"words": 71536,
+"raw": 407076,
+"gz": 148135,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"The Lady with the Dog",
+"I",
+"II",
+"III"
+],
+"notes": 0
+},
+"anna-karenina": {
+"secs": 238,
+"toc": 247,
+"imgs": 0,
+"imgKB": 0,
+"words": 349999,
+"raw": 2055058,
+"gz": 709755,
+"start": null,
+"sec": 1.3,
+"toc0": [
+"Part One",
+"Chapter 1",
+"Chapter 2",
+"Chapter 3"
+],
+"notes": 0
+},
+"jekyll-and-hyde": {
+"secs": 10,
+"toc": 10,
+"imgs": 0,
+"imgKB": 0,
+"words": 25579,
+"raw": 143077,
+"gz": 53865,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Story of the Door",
+"Search for Mr. Hyde",
+"Dr. Jekyll Was Quite at Ease",
+"The Carew Murder Case"
+],
+"notes": 0
+},
+"chekhov-plays": {
+"secs": 15,
+"toc": 22,
+"imgs": 0,
+"imgKB": 0,
+"words": 67081,
+"raw": 404939,
+"gz": 141663,
+"start": [
+1,
+0
+],
+"sec": 0.3,
+"toc0": [
+"Plays by Anton Chekhov, Second Series",
+"[The First Series Plays have been previously published by Project Gutenberg in etext numbers: 1753 through 1756]",
+"Introduction",
+"On the High Road"
+],
+"notes": 0
+},
+"treasure-island": {
+"secs": 34,
+"toc": 42,
+"imgs": 0,
+"imgKB": 0,
+"words": 68048,
+"raw": 379945,
+"gz": 139064,
+"start": [
+0,
+23
+],
+"sec": 0.3,
+"toc0": [
+"Treasure Island",
+"Treasure Island",
+"PART ONE—The Old Buccaneer",
+"I The Old Sea-dog at the “Admiral Benbow”"
+],
+"notes": 0
+},
+"a-study-in-scarlet": {
+"secs": 14,
+"toc": 17,
+"imgs": 0,
+"imgKB": 0,
+"words": 43301,
+"raw": 248934,
+"gz": 92635,
+"start": [
+0,
+1
+],
+"sec": 0.3,
+"toc0": [
+"A Study in Scarlet.",
+"Part I.",
+"Chapter I. Mr. Sherlock Holmes.",
+"Chapter II. the Science of Deduction."
+],
+"notes": 1
+},
+"the-hound-of-the-baskervilles": {
+"secs": 15,
+"toc": 17,
+"imgs": 0,
+"imgKB": 0,
+"words": 59174,
+"raw": 333280,
+"gz": 119383,
+"start": [
+0,
+4
+],
+"sec": 0.4,
+"toc0": [
+"Another Adventure of Sherlock Holmes",
+"Chapter 1. Mr. Sherlock Holmes",
+"Chapter 2. The Curse of the Baskervilles",
+"Chapter 3. The Problem"
+],
+"notes": 0
+},
+"adventures-of-sherlock-holmes": {
+"secs": 14,
+"toc": 15,
+"imgs": 0,
+"imgKB": 0,
+"words": 104483,
+"raw": 588827,
+"gz": 212571,
+"start": null,
+"sec": 0.5,
+"toc0": [
+"I. a Scandal in Bohemia",
+"I.",
+"II.",
+"III."
+],
+"notes": 0
+},
+"war-and-peace": {
+"secs": 364,
+"toc": 382,
+"imgs": 0,
+"imgKB": 0,
+"words": 561713,
+"raw": 3334547,
+"gz": 1169556,
+"start": null,
+"sec": 2.3,
+"toc0": [
+"Book One: 1805",
+"Chapter I",
+"Chapter II",
+"Chapter III"
+],
+"notes": 0
+},
+"the-time-machine": {
+"secs": 17,
+"toc": 17,
+"imgs": 0,
+"imgKB": 0,
+"words": 32385,
+"raw": 183434,
+"gz": 68135,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"I. Introduction",
+"II. The Machine",
+"III. The Time Traveller Returns",
+"IV. Time Travelling"
+],
+"notes": 0
+},
+"the-lost-world": {
+"secs": 17,
+"toc": 40,
+"imgs": 0,
+"imgKB": 0,
+"words": 75619,
+"raw": 429397,
+"gz": 161084,
+"start": [
+0,
+8
+],
+"sec": 0.3,
+"toc0": [
+"The Lost World",
+"By",
+"Sir Arthur Conan Doyle",
+"Copyright, 1912"
+],
+"notes": 0
+},
+"mother": {
+"secs": 39,
+"toc": 41,
+"imgs": 0,
+"imgKB": 0,
+"words": 131643,
+"raw": 777815,
+"gz": 277856,
+"start": null,
+"sec": 0.9,
+"toc0": [
+"Part I",
+"Chapter I",
+"Chapter II",
+"Chapter III"
+],
+"notes": 0
+},
+"the-war-of-the-worlds": {
+"secs": 27,
+"toc": 29,
+"imgs": 0,
+"imgKB": 0,
+"words": 59901,
+"raw": 345401,
+"gz": 127025,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Book One the Coming of the Martians",
+"I. the Eve of the War.",
+"II. the Falling Star.",
+"III. on Horsell Common."
+],
+"notes": 0
+},
+"the-island-of-doctor-moreau": {
+"secs": 23,
+"toc": 24,
+"imgs": 0,
+"imgKB": 0,
+"words": 43442,
+"raw": 249809,
+"gz": 91606,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Introduction.",
+"The Island of Doctor Moreau",
+"I. in the Dingey of the “Lady Vain.”",
+"II. the Man Who Was Going Nowhere."
+],
+"notes": 2
+},
+"the-invisible-man": {
+"secs": 28,
+"toc": 30,
+"imgs": 0,
+"imgKB": 0,
+"words": 48411,
+"raw": 287642,
+"gz": 103659,
+"start": [
+0,
+1
+],
+"sec": 0.2,
+"toc0": [
+"A Grotesque Romance",
+"Chapter I. the Strange Man’s Arrival",
+"Chapter II. Mr. Teddy Henfrey’s First Impressions",
+"Chapter III. the Thousand and One Bottles"
+],
+"notes": 0
+},
+"pushkin-prose-tales": {
+"secs": 14,
+"toc": 82,
+"imgs": 0,
+"imgKB": 0,
+"words": 121598,
+"raw": 736737,
+"gz": 260563,
+"start": [
+0,
+7
+],
+"sec": 1.3,
+"toc0": [
+"OF",
+"Alexander Poushkin",
+"T. Keane",
+"London"
+],
+"notes": 115
+},
+"the-call-of-the-wild": {
+"secs": 7,
+"toc": 7,
+"imgs": 0,
+"imgKB": 0,
+"words": 31767,
+"raw": 178781,
+"gz": 66822,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Chapter I. Into the Primitive",
+"Chapter II. The Law of Club and Fang",
+"Chapter III. The Dominant Primordial Beast",
+"Chapter IV. Who Has Won to Mastership"
+],
+"notes": 0
+},
+"around-the-world-in-80-days": {
+"secs": 37,
+"toc": 37,
+"imgs": 0,
+"imgKB": 0,
+"words": 62773,
+"raw": 385099,
+"gz": 137094,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Chapter I. in Which Phileas Fogg and Passepartout Accept Each Other, the One as Master, the Other as Man",
+"Chapter II. in Which Passepartout Is Convinced That He Has at Last Found His Ideal",
+"Chapter III. in Which a Conversation Takes Place Which Seems Likely to Cost Phileas Fogg Dear",
+"Chapter IV. in Which Phileas Fogg Astounds Passepartout, His Servant"
+],
+"notes": 1
+},
+"white-fang": {
+"secs": 25,
+"toc": 30,
+"imgs": 0,
+"imgKB": 0,
+"words": 72040,
+"raw": 407598,
+"gz": 142535,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Part I",
+"Chapter I the Trail of the Meat",
+"Chapter II the She-wolf",
+"Chapter III the Hunger Cry"
+],
+"notes": 0
+},
+"the-thirty-nine-steps": {
+"secs": 10,
+"toc": 10,
+"imgs": 0,
+"imgKB": 0,
+"words": 40910,
+"raw": 222012,
+"gz": 83801,
+"start": [
+0,
+3
+],
+"sec": 0.1,
+"toc0": [
+"Chapter I. The Man Who Died",
+"Chapter II. The Milkman Sets Out on his Travels",
+"Chapter III. The Adventure of the Literary Innkeeper",
+"Chapter IV. The Adventure of the Radical Candidate"
+],
+"notes": 0
+},
+"alice-in-wonderland": {
+"secs": 12,
+"toc": 14,
+"imgs": 0,
+"imgKB": 0,
+"words": 26538,
+"raw": 159815,
+"gz": 52561,
+"start": [
+0,
+1
+],
+"sec": 0.2,
+"toc0": [
+"The Millennium Fulcrum Edition 3.0",
+"CHAPTER I. Down the Rabbit-Hole",
+"CHAPTER II. The Pool of Tears",
+"CHAPTER III. A Caucus-Race and a Long Tale"
+],
+"notes": 0
+},
+"twenty-thousand-leagues": {
+"secs": 46,
+"toc": 48,
+"imgs": 0,
+"imgKB": 0,
+"words": 104499,
+"raw": 620827,
+"gz": 223301,
+"start": null,
+"sec": 0.4,
+"toc0": [
+"Part One",
+"Chapter I a Shifting Reef",
+"Chapter II Pro and Con",
+"Chapter III I Form My Resolution"
+],
+"notes": 0
+},
+"journey-to-the-centre-of-the-earth": {
+"secs": 45,
+"toc": 88,
+"imgs": 0,
+"imgKB": 0,
+"words": 85380,
+"raw": 505606,
+"gz": 184342,
+"start": [
+1,
+0
+],
+"sec": 0.4,
+"toc0": [
+"Chapter 1",
+"My Uncle Makes a Great Discovery",
+"Chapter 2",
+"The Mysterious Parchment"
+],
+"notes": 5
+},
+"poe-tales": {
+"secs": 24,
+"toc": 29,
+"imgs": 0,
+"imgKB": 0,
+"words": 95130,
+"raw": 563800,
+"gz": 210621,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"The Raven Edition VOLUME II.",
+"The Purloined Letter",
+"The Thousand-and-second Tale of Scheherazade",
+"A Descent into the Maelstrom."
+],
+"notes": 0
+},
+"king-solomons-mines": {
+"secs": 21,
+"toc": 24,
+"imgs": 0,
+"imgKB": 0,
+"words": 81537,
+"raw": 461140,
+"gz": 169471,
+"start": [
+1,
+1
+],
+"sec": 0.3,
+"toc0": [
+"Author’s Note",
+"Post Scriptum",
+"Introduction",
+"King Solomon’s Mines"
+],
+"notes": 14
+},
+"the-arabian-nights": {
+"secs": 35,
+"toc": 38,
+"imgs": 0,
+"imgKB": 0,
+"words": 111580,
+"raw": 610181,
+"gz": 210910,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Selected and Edited",
+"Andrew Lang",
+"after the edition of Longmans, Green and Co, 1918 (1898)",
+"Preface"
+],
+"notes": 0
+},
+"the-wonderful-wizard-of-oz": {
+"secs": 24,
+"toc": 26,
+"imgs": 0,
+"imgKB": 0,
+"words": 39461,
+"raw": 218749,
+"gz": 71058,
+"start": [
+0,
+6
+],
+"sec": 0.2,
+"toc0": [
+"Introduction",
+"The Wonderful Wizard of Oz",
+"Chapter I The Cyclone",
+"Chapter II The Council with the Munchkins"
+],
+"notes": 0
+},
+"peter-pan": {
+"secs": 17,
+"toc": 18,
+"imgs": 0,
+"imgKB": 0,
+"words": 47171,
+"raw": 271944,
+"gz": 97167,
+"start": [
+0,
+3
+],
+"sec": 0.2,
+"toc0": [
+"[Peter and Wendy]",
+"Chapter I. PETER BREAKS THROUGH",
+"Chapter II. THE SHADOW",
+"Chapter III. COME AWAY, COME AWAY!"
+],
+"notes": 0
+},
+"black-beauty": {
+"secs": 49,
+"toc": 55,
+"imgs": 0,
+"imgKB": 0,
+"words": 59749,
+"raw": 312910,
+"gz": 111288,
+"start": [
+0,
+11
+],
+"sec": 0.2,
+"toc0": [
+"The Autobiography of a Horse",
+"Black Beauty",
+"Part I",
+"01 My Early Home"
+],
+"notes": 0
+},
+"the-secret-garden": {
+"secs": 27,
+"toc": 27,
+"imgs": 0,
+"imgKB": 0,
+"words": 80481,
+"raw": 457745,
+"gz": 153212,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Chapter I. There Is No One Left",
+"Chapter II. Mistress Mary Quite Contrary",
+"Chapter III. Across the Moor",
+"Chapter IV. Martha"
+],
+"notes": 0
+},
+"a-little-princess": {
+"secs": 20,
+"toc": 40,
+"imgs": 0,
+"imgKB": 0,
+"words": 66252,
+"raw": 375656,
+"gz": 130841,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"A Little Princess",
+"1",
+"Sara",
+"MISS MINCHIN, Select Seminary for Young Ladies."
+],
+"notes": 0
+},
+"anne-of-green-gables": {
+"secs": 38,
+"toc": 39,
+"imgs": 0,
+"imgKB": 0,
+"words": 102267,
+"raw": 586944,
+"gz": 210213,
+"start": [
+0,
+1
+],
+"sec": 0.3,
+"toc0": [
+"Anne of Green Gables",
+"CHAPTER I. Mrs. Rachel Lynde Is Surprised",
+"CHAPTER II. Matthew Cuthbert Is Surprised",
+"CHAPTER III. Marilla Cuthbert Is Surprised"
+],
+"notes": 0
+},
+"the-jungle-book": {
+"secs": 11,
+"toc": 14,
+"imgs": 0,
+"imgKB": 0,
+"words": 50799,
+"raw": 287372,
+"gz": 100466,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Mowgli’s Brothers",
+"Hunting-Song of the Seeonee Pack",
+"Kaa’s Hunting",
+"Road-Song of the Bandar-Log"
+],
+"notes": 0
+},
+"just-so-stories": {
+"secs": 12,
+"toc": 13,
+"imgs": 0,
+"imgKB": 0,
+"words": 28717,
+"raw": 170082,
+"gz": 53103,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"How the Whale Got His Throat",
+"How the Camel Got His Hump",
+"NOW this is the next tale, and it tells how the Camel got his big hump.",
+"How the Rhinoceros Got His Skin"
+],
+"notes": 0
+},
+"the-happy-prince": {
+"secs": 5,
+"toc": 5,
+"imgs": 0,
+"imgKB": 0,
+"words": 16205,
+"raw": 91115,
+"gz": 30967,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"The Happy Prince.",
+"The Nightingale and the Rose.",
+"The Selfish Giant.",
+"The Devoted Friend."
+],
+"notes": 0
+},
+"the-wind-in-the-willows": {
+"secs": 12,
+"toc": 13,
+"imgs": 0,
+"imgKB": 0,
+"words": 58447,
+"raw": 340042,
+"gz": 127226,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Author Of “The Golden Age,” “Dream Days,” Etc.",
+"I. the River Bank",
+"II. the Open Road",
+"III. the Wild Wood"
+],
+"notes": 0
+},
+"heidi": {
+"secs": 24,
+"toc": 25,
+"imgs": 0,
+"imgKB": 0,
+"words": 91715,
+"raw": 502811,
+"gz": 171991,
+"start": [
+1,
+1
+],
+"sec": 0.2,
+"toc0": [
+"Introduction",
+"Heidi",
+"Chapter I. Up the Mountain to Alm-uncle",
+"Chapter II. at Home with Grandfather"
+],
+"notes": 0
+},
+"the-railway-children": {
+"secs": 14,
+"toc": 15,
+"imgs": 0,
+"imgKB": 0,
+"words": 59294,
+"raw": 349061,
+"gz": 121102,
+"start": [
+0,
+1
+],
+"sec": 0.3,
+"toc0": [
+"To my dear son Paul Bland, behind whose knowledge of railways my ignorance confidently shelters.",
+"Chapter I. The beginning of things.",
+"Chapter II. Peter's coal-mine.",
+"Chapter III. The old gentleman."
+],
+"notes": 0
+},
+"andersens-fairy-tales": {
+"secs": 18,
+"toc": 20,
+"imgs": 0,
+"imgKB": 0,
+"words": 55350,
+"raw": 309793,
+"gz": 110161,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"The Emperor's New Clothes",
+"The Swineherd",
+"The Real Princess",
+"The Shoes of Fortune"
+],
+"notes": 0
+},
+"grimms-fairy-tales": {
+"secs": 61,
+"toc": 63,
+"imgs": 0,
+"imgKB": 0,
+"words": 100840,
+"raw": 541131,
+"gz": 176551,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"The Brothers Grimm Fairy Tales",
+"The Golden Bird",
+"Hans in Luck",
+"Jorinda and Jorindel"
+],
+"notes": 0
+},
+"macbeth": {
+"secs": 25,
+"toc": 33,
+"imgs": 0,
+"imgKB": 0,
+"words": 18228,
+"raw": 120870,
+"gz": 43922,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Act I",
+"SCENE I. An open Place.",
+"SCENE II. A Camp near Forres.",
+"SCENE III. A heath."
+],
+"notes": 0
+},
+"romeo-and-juliet": {
+"secs": 24,
+"toc": 32,
+"imgs": 0,
+"imgKB": 0,
+"words": 26040,
+"raw": 163915,
+"gz": 58579,
+"start": [
+1,
+0
+],
+"sec": 0.3,
+"toc0": [
+"Dramatis Personæ",
+"SCENE. During the greater part of the Play in Verona; once, in the Fifth Act, at Mantua.",
+"The Prologue",
+"Act I"
+],
+"notes": 0
+},
+"aesops-fables": {
+"secs": 108,
+"toc": 293,
+"imgs": 0,
+"imgKB": 0,
+"words": 39618,
+"raw": 221902,
+"gz": 80614,
+"start": null,
+"sec": 0.4,
+"toc0": [
+"A New Translation by",
+"V. S. Vernon Jones",
+"G. K. Chesterton",
+"And Illustrations by"
+],
+"notes": 0
+},
+"hamlet": {
+"secs": 20,
+"toc": 27,
+"imgs": 0,
+"imgKB": 0,
+"words": 32157,
+"raw": 208514,
+"gz": 73862,
+"start": [
+0,
+3
+],
+"sec": 0.4,
+"toc0": [
+"Dramatis Personæ",
+"SCENE. Elsinore.",
+"Act I",
+"SCENE I. Elsinore. A platform before the Castle."
+],
+"notes": 0
+},
+"a-midsummer-nights-dream": {
+"secs": 9,
+"toc": 16,
+"imgs": 0,
+"imgKB": 0,
+"words": 17351,
+"raw": 111631,
+"gz": 40780,
+"start": [
+0,
+3
+],
+"sec": 0.2,
+"toc0": [
+"Dramatis Personæ",
+"SCENE: Athens, and a wood not far from it",
+"Act I",
+"SCENE I. Athens. A room in the Palace of Theseus"
+],
+"notes": 0
+},
+"othello": {
+"secs": 13,
+"toc": 22,
+"imgs": 0,
+"imgKB": 0,
+"words": 28097,
+"raw": 178469,
+"gz": 62803,
+"start": [
+0,
+5
+],
+"sec": 0.4,
+"toc0": [
+"Dramatis Personæ",
+"SCENE: The First Act in Venice; during the rest of the Play at a Seaport in Cyprus.",
+"Act I",
+"SCENE I. Venice. A street."
+],
+"notes": 0
+},
+"the-tempest": {
+"secs": 10,
+"toc": 17,
+"imgs": 0,
+"imgKB": 0,
+"words": 17650,
+"raw": 114226,
+"gz": 42279,
+"start": [
+0,
+7
+],
+"sec": 0.3,
+"toc0": [
+"Dramatis Personæ",
+"SCENE: The sea, with a Ship; afterwards an Island.",
+"Act I",
+"SCENE I. On a ship at sea; a tempestuous noise of thunder and lightning heard."
+],
+"notes": 0
+},
+"king-lear": {
+"secs": 21,
+"toc": 31,
+"imgs": 0,
+"imgKB": 0,
+"words": 27743,
+"raw": 178600,
+"gz": 64529,
+"start": null,
+"sec": 0.5,
+"toc0": [
+"Act I",
+"SCENE I. A Room of State in King Lear’s Palace",
+"SCENE II. A Hall in the Earl of Gloucester’s Castle",
+"SCENE III. A Room in the Duke of Albany’s Palace"
+],
+"notes": 0
+},
+"the-importance-of-being-earnest": {
+"secs": 3,
+"toc": 10,
+"imgs": 0,
+"imgKB": 0,
+"words": 20840,
+"raw": 128000,
+"gz": 42632,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"A Trivial Comedy for Serious People",
+"The Persons in the Play",
+"The Scenes of the Play",
+"London: St. James’s Theatre"
+],
+"notes": 0
+},
+"shakespeares-sonnets": {
+"secs": 52,
+"toc": 155,
+"imgs": 0,
+"imgKB": 0,
+"words": 17672,
+"raw": 138822,
+"gz": 43136,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"The Sonnets",
+"I",
+"II",
+"III"
+],
+"notes": 0
+},
+"julius-caesar": {
+"secs": 16,
+"toc": 25,
+"imgs": 0,
+"imgKB": 0,
+"words": 21082,
+"raw": 134974,
+"gz": 46803,
+"start": [
+0,
+6
+],
+"sec": 0.3,
+"toc0": [
+"Dramatis Personæ",
+"SCENE: Rome, the conspirators’ camp near Sardis, and the plains of Philippi.",
+"Act I",
+"SCENE I. Rome. A street."
+],
+"notes": 0
+},
+"a-dolls-house": {
+"secs": 3,
+"toc": 5,
+"imgs": 0,
+"imgKB": 0,
+"words": 26687,
+"raw": 158012,
+"gz": 51021,
+"start": [
+0,
+4
+],
+"sec": 0.3,
+"toc0": [
+"Dramatis Personae",
+"A Doll’s House",
+"Act I",
+"Act II"
+],
+"notes": 0
+},
+"the-odyssey": {
+"secs": 26,
+"toc": 27,
+"imgs": 0,
+"imgKB": 0,
+"words": 120361,
+"raw": 640918,
+"gz": 225837,
+"start": [
+2,
+1
+],
+"sec": 0.4,
+"toc0": [
+"Preface to First Edition",
+"Preface to Second Edition",
+"The Odyssey",
+"Book I"
+],
+"notes": 0
+},
+"the-iliad": {
+"secs": 24,
+"toc": 25,
+"imgs": 0,
+"imgKB": 0,
+"words": 152689,
+"raw": 821259,
+"gz": 282935,
+"start": [
+0,
+1
+],
+"sec": 0.3,
+"toc0": [
+"by Samuel Butler",
+"Book I.",
+"Book II.",
+"Book III."
+],
+"notes": 0
+},
+"faust": {
+"secs": 25,
+"toc": 35,
+"imgs": 0,
+"imgKB": 0,
+"words": 37293,
+"raw": 254791,
+"gz": 97108,
+"start": null,
+"sec": 0.6,
+"toc0": [
+"Faust",
+"Johann Wolfgang von Goethe",
+"Harry Clarke",
+"Bayard Taylor"
+],
+"notes": 11
+},
+"the-rubaiyat": {
+"secs": 4,
+"toc": 5,
+"imgs": 0,
+"imgKB": 0,
+"words": 11711,
+"raw": 83286,
+"gz": 28169,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Introduction",
+"Omar Khayyam, The Astronomer-Poet of Persia.",
+"First Edition",
+"Fifth Edition"
+],
+"notes": 0
+},
+"beowulf": {
+"secs": 49,
+"toc": 94,
+"imgs": 0,
+"imgKB": 0,
+"words": 32591,
+"raw": 228228,
+"gz": 82219,
+"start": null,
+"sec": 0.7,
+"toc0": [
+"Preface.",
+"The Story.",
+"Abbreviations Used in the Notes.",
+"Bibliography of Translations."
+],
+"notes": 0
+},
+"paradise-lost": {
+"secs": 13,
+"toc": 14,
+"imgs": 0,
+"imgKB": 0,
+"words": 80239,
+"raw": 503708,
+"gz": 196980,
+"start": [
+1,
+1
+],
+"sec": 0.7,
+"toc0": [
+"Introduction (one page)",
+"Paradise Lost",
+"Book I",
+"Book II"
+],
+"notes": 0
+},
+"the-divine-comedy": {
+"secs": 100,
+"toc": 104,
+"imgs": 0,
+"imgKB": 0,
+"words": 108413,
+"raw": 682016,
+"gz": 264008,
+"start": [
+0,
+5
+],
+"sec": 1.3,
+"toc0": [
+"By Dante Alighieri",
+"Hell  or the Inferno",
+"Canto I",
+"Canto II"
+],
+"notes": 0
+},
+"through-the-looking-glass": {
+"secs": 11,
+"toc": 14,
+"imgs": 1,
+"imgKB": 104,
+"words": 29852,
+"raw": 293739,
+"gz": 143903,
+"start": [
+1,
+0
+],
+"sec": 0.5,
+"toc0": [
+"And What Alice Found There",
+"The Millennium Fulcrum Edition 1.7",
+"CHAPTER I. Looking-Glass House",
+"CHAPTER II. The Garden of Live Flowers"
+],
+"notes": 0
+},
+"the-velveteen-rabbit": {
+"secs": 1,
+"toc": 0,
+"imgs": 8,
+"imgKB": 271,
+"words": 3896,
+"raw": 300304,
+"gz": 222915,
+"start": null,
+"sec": 0.4,
+"toc0": [],
+"notes": 0
+},
+"calculus-made-easy": {
+"secs": 23,
+"toc": 24,
+"imgs": 66,
+"imgKB": 212,
+"words": 60131,
+"raw": 1163285,
+"gz": 302156,
+"start": [
+1,
+0
+],
+"sec": 2.5,
+"toc0": [
+"Calculus Made Easy:",
+"Prologue",
+"Chapter I.  to Deliver You from the Preliminary Terrors.",
+"Chapter II.  on Different Degrees of Smallness."
+],
+"notes": 7
+},
+"euclids-elements": {
+"secs": 16,
+"toc": 10,
+"imgs": 316,
+"imgKB": 666,
+"words": 95016,
+"raw": 1383255,
+"gz": 686397,
+"start": [
+3,
+0
+],
+"sec": 13.4,
+"toc0": [
+"THE FIRST SIX BOOKS OF THE ELEMENTS OF EUCLID, AND PROPOSITIONS I.-XXI. OF BOOK XI., AND AN   APPENDIX ON THE CYLINDER, SPHERE, CONE, Etc.  ",
+"Preface.",
+"Introduction.",
+"Book I. Theory of Angles, Triangles, Parallel Lines, and Parallelograms."
+],
+"notes": 0
+},
+"gitanjali": {
+"secs": 40,
+"toc": 108,
+"imgs": 0,
+"imgKB": 0,
+"words": 14516,
+"raw": 80691,
+"gz": 29855,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"by Rabindranath Tagore",
+"Introduction",
+"II",
+"III"
+],
+"notes": 0
+},
+"the-divan-of-hafiz": {
+"secs": 49,
+"toc": 81,
+"imgs": 0,
+"imgKB": 0,
+"words": 34666,
+"raw": 201169,
+"gz": 77628,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"To Hafiz of Shiraz",
+"Introduction",
+"Poems from the Divan of Hafiz",
+"I"
+],
+"notes": 0
+},
+"the-prophet": {
+"secs": 1,
+"toc": 4,
+"imgs": 0,
+"imgKB": 0,
+"words": 12473,
+"raw": 70137,
+"gz": 24255,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"New York: Alfred A. Knopf",
+"1923",
+"The Books of Kahlil Gibran",
+"The Prophet"
+],
+"notes": 0
+},
+"the-raven": {
+"secs": 1,
+"toc": 0,
+"imgs": 0,
+"imgKB": 0,
+"words": 1074,
+"raw": 7069,
+"gz": 2910,
+"start": null,
+"sec": 0.0,
+"toc0": [],
+"notes": 0
+},
+"apology": {
+"secs": 2,
+"toc": 2,
+"imgs": 0,
+"imgKB": 0,
+"words": 16081,
+"raw": 86849,
+"gz": 30996,
+"start": null,
+"sec": 0.0,
+"toc0": [
+"Introduction.",
+"Apology"
+],
+"notes": 0
+},
+"crito": {
+"secs": 2,
+"toc": 2,
+"imgs": 0,
+"imgKB": 0,
+"words": 6577,
+"raw": 36529,
+"gz": 13477,
+"start": null,
+"sec": 0.0,
+"toc0": [
+"Introduction",
+"Crito"
+],
+"notes": 0
+},
+"phaedo": {
+"secs": 3,
+"toc": 2,
+"imgs": 0,
+"imgKB": 0,
+"words": 42766,
+"raw": 236860,
+"gz": 79995,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Introduction.",
+"Phaedo"
+],
+"notes": 0
+},
+"leaves-of-grass": {
+"secs": 168,
+"toc": 377,
+"imgs": 0,
+"imgKB": 0,
+"words": 121630,
+"raw": 979400,
+"gz": 308625,
+"start": null,
+"sec": 0.4,
+"toc0": [
+"Book I. Inscriptions",
+"One’s-Self I Sing",
+"As I Ponder’d in Silence",
+"In Cabin’d Ships at Sea"
+],
+"notes": 0
+},
+"persian-literature": {
+"secs": 71,
+"toc": 108,
+"imgs": 0,
+"imgKB": 0,
+"words": 142896,
+"raw": 901202,
+"gz": 325441,
+"start": null,
+"sec": 0.8,
+"toc0": [
+"The Sháh Námeh, the Rubáiyát the Divan, and the Gulistan",
+"Special Introduction",
+"The Sháh Námeh",
+"The Rubáiyát"
+],
+"notes": 0
+},
+"symposium": {
+"secs": 3,
+"toc": 2,
+"imgs": 0,
+"imgKB": 0,
+"words": 32582,
+"raw": 179686,
+"gz": 63895,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Introduction.",
+"Symposium"
+],
+"notes": 0
+},
+"poetics": {
+"secs": 22,
+"toc": 28,
+"imgs": 0,
+"imgKB": 0,
+"words": 14952,
+"raw": 86874,
+"gz": 30874,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"A Translation By S. H. Butcher",
+"Aristotle's Poetics",
+"I",
+"II"
+],
+"notes": 0
+},
+"enchiridion": {
+"secs": 20,
+"toc": 52,
+"imgs": 0,
+"imgKB": 0,
+"words": 7158,
+"raw": 43067,
+"gz": 15961,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"The Enchiridion",
+"I",
+"II",
+"III"
+],
+"notes": 11
+},
+"politics": {
+"secs": 104,
+"toc": 117,
+"imgs": 0,
+"imgKB": 0,
+"words": 99033,
+"raw": 558343,
+"gz": 176596,
+"start": [
+2,
+1
+],
+"sec": 0.4,
+"toc0": [
+"A Treatise on Government",
+"London &.Toronto Published By J M Dent & Sons Ltd. &.In New York By E. P. Dutton &. Co",
+"First Issue Of This Edition 1912 Reprinted 1919, 1923, 1928",
+"Introduction"
+],
+"notes": 0
+},
+"the-republic": {
+"secs": 17,
+"toc": 13,
+"imgs": 0,
+"imgKB": 0,
+"words": 216237,
+"raw": 1223620,
+"gz": 416786,
+"start": [
+7,
+11
+],
+"sec": 1.1,
+"toc0": [
+"Introduction and Analysis.",
+"The Republic.",
+"Persons of the Dialogue.",
+"Book I."
+],
+"notes": 0
+},
+"seneca-morals": {
+"secs": 61,
+"toc": 64,
+"imgs": 0,
+"imgKB": 0,
+"words": 113369,
+"raw": 622107,
+"gz": 223554,
+"start": [
+3,
+1
+],
+"sec": 0.4,
+"toc0": [
+"To the Reader.",
+"Of Seneca’s Writings.",
+"Seneca’s Life and Death.",
+"Seneca of Benefits."
+],
+"notes": 0
+},
+"utopia": {
+"secs": 10,
+"toc": 11,
+"imgs": 0,
+"imgKB": 0,
+"words": 43465,
+"raw": 239135,
+"gz": 84689,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Utopia",
+"Introduction",
+"Discourses of Raphael Hythloday, of the Best State of a Commonwealth",
+"Of Their Towns, Particularly of Amaurot"
+],
+"notes": 0
+},
+"discourse-on-method": {
+"secs": 6,
+"toc": 7,
+"imgs": 0,
+"imgKB": 0,
+"words": 23015,
+"raw": 128965,
+"gz": 43535,
+"start": [
+0,
+2
+],
+"sec": 0.0,
+"toc0": [
+"Prefatory Note by the Author",
+"Part I",
+"Part II",
+"Part III"
+],
+"notes": 0
+},
+"the-consolation-of-philosophy": {
+"secs": 51,
+"toc": 94,
+"imgs": 0,
+"imgKB": 0,
+"words": 41989,
+"raw": 268484,
+"gz": 95590,
+"start": [
+2,
+1
+],
+"sec": 0.6,
+"toc0": [
+"H.r. James, M.a., Ch. Ch. Oxford.",
+"Preface.",
+"Proem.",
+"Verse Interludes."
+],
+"notes": 19
+},
+"the-prince": {
+"secs": 33,
+"toc": 36,
+"imgs": 0,
+"imgKB": 0,
+"words": 47955,
+"raw": 287891,
+"gz": 100184,
+"start": [
+6,
+1
+],
+"sec": 0.2,
+"toc0": [
+"Introduction",
+"YOUTH — Æt. 1-25—1469-94",
+"OFFICE — Æt. 25-43—1494-1512",
+"LITERATURE AND DEATH — Æt. 43-58—1512-27"
+],
+"notes": 48
+},
+"ethics-spinoza": {
+"secs": 8,
+"toc": 32,
+"imgs": 0,
+"imgKB": 0,
+"words": 87472,
+"raw": 504741,
+"gz": 137281,
+"start": [
+0,
+2
+],
+"sec": 0.3,
+"toc0": [
+"(Ethica Ordine Geometrico Demonstrata)",
+"Benedict de Spinoza",
+"Part I. Concerning God.",
+"Definitions."
+],
+"notes": 0
+},
+"second-treatise-of-government": {
+"secs": 21,
+"toc": 42,
+"imgs": 0,
+"imgKB": 0,
+"words": 56420,
+"raw": 316661,
+"gz": 103365,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Two Treatises of Government",
+"Preface",
+"Book II",
+"Chapter. I."
+],
+"notes": 0
+},
+"meditations": {
+"secs": 15,
+"toc": 27,
+"imgs": 0,
+"imgKB": 0,
+"words": 64963,
+"raw": 423405,
+"gz": 146260,
+"start": null,
+"sec": 1.1,
+"toc0": [
+"The Thoughts",
+"OF",
+"The Emperor",
+"George Long"
+],
+"notes": 165
+},
+"groundwork-metaphysic-of-morals": {
+"secs": 12,
+"toc": 16,
+"imgs": 0,
+"imgKB": 0,
+"words": 30785,
+"raw": 182011,
+"gz": 56234,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Fundamental Principles of the Metaphysic of Morals",
+"1785",
+"Preface",
+"First Section—transition from the Common Rational Knowledge of Morality to the Philosophical"
+],
+"notes": 0
+},
+"an-enquiry-concerning-human-understanding": {
+"secs": 12,
+"toc": 38,
+"imgs": 0,
+"imgKB": 0,
+"words": 48328,
+"raw": 321505,
+"gz": 105583,
+"start": [
+0,
+3
+],
+"sec": 0.3,
+"toc0": [
+"Extracted from:",
+"Section 1.",
+"Of the Different Species of Philosophy.",
+"Section II"
+],
+"notes": 34
+},
+"utilitarianism": {
+"secs": 5,
+"toc": 6,
+"imgs": 0,
+"imgKB": 0,
+"words": 27573,
+"raw": 173570,
+"gz": 57633,
+"start": [
+0,
+1
+],
+"sec": 0.1,
+"toc0": [
+"Utilitarianism.",
+"Chapter I.",
+"Chapter II.",
+"Chapter III."
+],
+"notes": 4
+},
+"the-critique-of-pure-reason": {
+"secs": 90,
+"toc": 107,
+"imgs": 0,
+"imgKB": 0,
+"words": 199434,
+"raw": 1230166,
+"gz": 353767,
+"start": null,
+"sec": 0.4,
+"toc0": [
+"Preface to the First Edition 1781",
+"Preface to the Second Edition 1787",
+"Introduction",
+"I. Of the difference between Pure and Empirical Knowledge"
+],
+"notes": 0
+},
+"on-liberty": {
+"secs": 9,
+"toc": 8,
+"imgs": 0,
+"imgKB": 0,
+"words": 50934,
+"raw": 309663,
+"gz": 108299,
+"start": [
+3,
+0
+],
+"sec": 0.2,
+"toc0": [
+"Introduction. I.",
+"II.",
+"III.",
+"Chapter I. Introductory."
+],
+"notes": 14
+},
+"leviathan": {
+"secs": 398,
+"toc": 726,
+"imgs": 0,
+"imgKB": 0,
+"words": 212872,
+"raw": 1262503,
+"gz": 421385,
+"start": [
+2,
+0
+],
+"sec": 0.6,
+"toc0": [
+"1651",
+"Thomas Hobbes of Malmesbury  Printed for Andrew Crooke, at the Green Dragon in St. Paul’s Churchyard, 1651.",
+"The Introduction",
+"Part I. of Man"
+],
+"notes": 0
+},
+"beyond-good-and-evil": {
+"secs": 11,
+"toc": 13,
+"imgs": 0,
+"imgKB": 0,
+"words": 62585,
+"raw": 388359,
+"gz": 149194,
+"start": [
+1,
+0
+],
+"sec": 0.1,
+"toc0": [
+"Preface",
+"Chapter I. Prejudices of Philosophers",
+"Chapter II. the Free Spirit",
+"Chapter III. the Religious Mood"
+],
+"notes": 0
+},
+"pragmatism": {
+"secs": 9,
+"toc": 12,
+"imgs": 0,
+"imgKB": 0,
+"words": 51978,
+"raw": 309332,
+"gz": 116042,
+"start": [
+1,
+1
+],
+"sec": 0.1,
+"toc0": [
+"A New Name for Some Old Ways of Thinking",
+"To the Memory of John Stuart Mill  from whom I first learned the pragmatic openness of mind and whom my fancy likes to picture as our leader",
+"Preface",
+"Pragmatism"
+],
+"notes": 0
+},
+"emerson-essays": {
+"secs": 12,
+"toc": 24,
+"imgs": 0,
+"imgKB": 0,
+"words": 74194,
+"raw": 420045,
+"gz": 161319,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"I. History",
+"History",
+"II. Self-reliance",
+"Self-reliance"
+],
+"notes": 1
+},
+"tao-te-ching": {
+"secs": 2,
+"toc": 5,
+"imgs": 0,
+"imgKB": 0,
+"words": 10651,
+"raw": 63191,
+"gz": 22036,
+"start": [
+0,
+3
+],
+"sec": 0.0,
+"toc0": [
+"The Tao Teh King,",
+"OR",
+"The Tao and Its Characteristics",
+"Part 1."
+],
+"notes": 0
+},
+"walden": {
+"secs": 20,
+"toc": 21,
+"imgs": 0,
+"imgKB": 0,
+"words": 115901,
+"raw": 645257,
+"gz": 247160,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Walden",
+"Walden",
+"Economy",
+"Where I Lived, and What I Lived For"
+],
+"notes": 0
+},
+"the-analects": {
+"secs": 2,
+"toc": 24,
+"imgs": 0,
+"imgKB": 0,
+"words": 29239,
+"raw": 165139,
+"gz": 53759,
+"start": [
+0,
+6
+],
+"sec": 0.0,
+"toc0": [
+"The Chinese Classics",
+"In Five Volumes",
+"Confucian Analects the Great Learning the Doctrine of the Mean",
+"Confucian Analects. Book I. Hsio R."
+],
+"notes": 0
+},
+"thus-spake-zarathustra": {
+"secs": 82,
+"toc": 88,
+"imgs": 0,
+"imgKB": 0,
+"words": 94598,
+"raw": 568883,
+"gz": 205062,
+"start": [
+1,
+2
+],
+"sec": 0.7,
+"toc0": [
+"Introduction by Mrs Forster-nietzsche.",
+"Thus Spake Zarathustra.",
+"First Part. Zarathustra’s Discourses.",
+"Zarathustra’s Prologue."
+],
+"notes": 0
+},
+"bhagavad-gita": {
+"secs": 19,
+"toc": 20,
+"imgs": 0,
+"imgKB": 0,
+"words": 20031,
+"raw": 167222,
+"gz": 53038,
+"start": [
+1,
+0
+],
+"sec": 0.4,
+"toc0": [
+"The Song Celestial. or Bhagavad-Gita (From the Mahabharata)",
+"Preface",
+"Chapter I",
+"Chapter II"
+],
+"notes": 0
+},
+"emily-dickinson-poems": {
+"secs": 4,
+"toc": 5,
+"imgs": 0,
+"imgKB": 0,
+"words": 30884,
+"raw": 208744,
+"gz": 78381,
+"start": null,
+"sec": 2.8,
+"toc0": [
+"Poems",
+"First Series",
+"Second Series",
+"Third Series"
+],
+"notes": 0
+},
+"the-art-of-war": {
+"secs": 22,
+"toc": 29,
+"imgs": 0,
+"imgKB": 0,
+"words": 16925,
+"raw": 106420,
+"gz": 36426,
+"start": null,
+"sec": 0.5,
+"toc0": [
+"The Book of War",
+"The Book of War",
+"Introduction",
+"I"
+],
+"notes": 21
+},
+"talks-to-teachers": {
+"secs": 19,
+"toc": 25,
+"imgs": 0,
+"imgKB": 0,
+"words": 61529,
+"raw": 367258,
+"gz": 135702,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"And to Students on Some of Life's Ideals,",
+"New York Henry Holt and Company 1925",
+"Copyright, 1899, 1900",
+"Press of Geo. H. Ellis Co. (Inc.) Boston"
+],
+"notes": 20
+},
+"nicomachean-ethics": {
+"secs": 120,
+"toc": 143,
+"imgs": 0,
+"imgKB": 0,
+"words": 101706,
+"raw": 664077,
+"gz": 214218,
+"start": [
+2,
+1
+],
+"sec": 2.5,
+"toc0": [
+"Introduction by J. A. Smith",
+"Introduction",
+"The following is a list of the works of Aristotle:—",
+"Aristotle’s Ethics"
+],
+"notes": 231
+},
+"dream-psychology": {
+"secs": 10,
+"toc": 19,
+"imgs": 0,
+"imgKB": 0,
+"words": 53834,
+"raw": 324329,
+"gz": 110136,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Psychoanalysis for Beginners",
+"Authorized English Translation by",
+"M. D. Eder",
+"André Tridon"
+],
+"notes": 0
+},
+"montaigne-essays": {
+"secs": 131,
+"toc": 141,
+"imgs": 0,
+"imgKB": 0,
+"words": 513930,
+"raw": 3062992,
+"gz": 1128970,
+"start": [
+16,
+4
+],
+"sec": 1.2,
+"toc0": [
+"1877",
+"Preface",
+"The Life of Montaigne",
+"I.——To Monsieur de MONTAIGNE"
+],
+"notes": 0
+},
+"the-interpretation-of-dreams": {
+"secs": 36,
+"toc": 34,
+"imgs": 0,
+"imgKB": 0,
+"words": 188059,
+"raw": 1119549,
+"gz": 380141,
+"start": null,
+"sec": 0.9,
+"toc0": [
+"Introductory Remarks",
+"Preface to the Second Edition",
+"Preface to the Third Edition",
+"Translator’s Preface"
+],
+"notes": 1
+},
+"the-crowd": {
+"secs": 10,
+"toc": 74,
+"imgs": 0,
+"imgKB": 0,
+"words": 54900,
+"raw": 338237,
+"gz": 117374,
+"start": [
+1,
+0
+],
+"sec": 0.1,
+"toc0": [
+"Introduction the Era of Crowds",
+"Book I the Mind of Crowds",
+"Chapter I General Characteristics of Crowds— Psychological Law of Their Mental Unity",
+"Chapter II the Sentiments and Morality of Crowds"
+],
+"notes": 0
+},
+"introduction-to-psychoanalysis": {
+"secs": 29,
+"toc": 32,
+"imgs": 0,
+"imgKB": 0,
+"words": 155614,
+"raw": 941194,
+"gz": 317241,
+"start": [
+1,
+0
+],
+"sec": 0.9,
+"toc0": [
+"Preface",
+"Part I  the Psychology of Errors",
+"First Lecture   Introduction",
+"Second Lecture   The Psychology of Errors"
+],
+"notes": 39
+},
+"psychopathology-of-everyday-life": {
+"secs": 13,
+"toc": 31,
+"imgs": 0,
+"imgKB": 0,
+"words": 65552,
+"raw": 427398,
+"gz": 150715,
+"start": null,
+"sec": 1.0,
+"toc0": [
+"Introduction",
+"I",
+"Forgetting of Proper Names",
+"II"
+],
+"notes": 83
+},
+"human-nature-and-conduct": {
+"secs": 29,
+"toc": 32,
+"imgs": 0,
+"imgKB": 0,
+"words": 83694,
+"raw": 518428,
+"gz": 182240,
+"start": null,
+"sec": 0.4,
+"toc0": [
+"[pg 001]INTRODUCTION",
+"[pg 014]PART ONE  THE PLACE OF HABIT IN CONDUCT",
+"I",
+"[pg 024]II"
+],
+"notes": 9
+},
+"how-we-think": {
+"secs": 17,
+"toc": 38,
+"imgs": 0,
+"imgKB": 0,
+"words": 63483,
+"raw": 517969,
+"gz": 140433,
+"start": [
+1,
+1
+],
+"sec": 0.6,
+"toc0": [
+"John Dewey",
+"Preface",
+"How We Think",
+"Part One: the Problem of Training Thought"
+],
+"notes": 29
+},
+"psychology-and-industrial-efficiency": {
+"secs": 26,
+"toc": 58,
+"imgs": 0,
+"imgKB": 0,
+"words": 62990,
+"raw": 393977,
+"gz": 125896,
+"start": [
+4,
+0
+],
+"sec": 0.3,
+"toc0": [
+"Prefatory Note",
+"Psychology and Industrial Efficiency",
+"Introduction",
+"I"
+],
+"notes": 55
+},
+"principles-of-psychology-2": {
+"secs": 16,
+"toc": 132,
+"imgs": 0,
+"imgKB": 0,
+"words": 229831,
+"raw": 1696829,
+"gz": 606598,
+"start": null,
+"sec": 10.1,
+"toc0": [
+"Professor of Psychology in Harvard University",
+"In Two Volumes",
+"Vol II.",
+"New York Henry Holt and Company"
+],
+"notes": 576
+},
+"on-the-origin-of-species": {
+"secs": 17,
+"toc": 17,
+"imgs": 0,
+"imgKB": 0,
+"words": 151224,
+"raw": 910862,
+"gz": 283918,
+"start": [
+2,
+0
+],
+"sec": 0.4,
+"toc0": [
+"Deteailed Contents. on the Origin of Species.",
+"On the Origin of Species.",
+"Introduction.",
+"Chapter I. Variation Under Domestication."
+],
+"notes": 0
+},
+"the-descent-of-man": {
+"secs": 121,
+"toc": 131,
+"imgs": 0,
+"imgKB": 0,
+"words": 307292,
+"raw": 1882725,
+"gz": 625101,
+"start": [
+3,
+0
+],
+"sec": 0.7,
+"toc0": [
+"Preface to the Second Edition.",
+"Detailed Table of Contents",
+"The Descent of Man; and Selection in Relation to Sex.",
+"Introduction."
+],
+"notes": 0
+},
+"principles-of-psychology-1": {
+"secs": 17,
+"toc": 144,
+"imgs": 0,
+"imgKB": 0,
+"words": 235476,
+"raw": 1692812,
+"gz": 599704,
+"start": [
+1,
+1
+],
+"sec": 11.9,
+"toc0": [
+"Professor of Psychology in Harvard University",
+"In Two Volumes",
+"Vol. I",
+"New York Henry Holt and Company"
+],
+"notes": 617
+},
+"the-voyage-of-the-beagle": {
+"secs": 23,
+"toc": 23,
+"imgs": 0,
+"imgKB": 0,
+"words": 205872,
+"raw": 1196452,
+"gz": 436345,
+"start": [
+1,
+1
+],
+"sec": 0.4,
+"toc0": [
+"Preface",
+"The Voyage of the Beagle",
+"Chapter I — St. Jago—cape De Verd Islands",
+"Chapter II — Rio De Janeiro"
+],
+"notes": 0
+},
+"the-malay-archipelago": {
+"secs": 21,
+"toc": 33,
+"imgs": 0,
+"imgKB": 0,
+"words": 113286,
+"raw": 652259,
+"gz": 237148,
+"start": [
+1,
+1
+],
+"sec": 0.2,
+"toc0": [
+"THE MALAY ARCHIPELAGO, VOLUME I. (of II.)",
+"Preface.",
+"The Malay Archipelago.",
+"Chapter I. Physical Geography."
+],
+"notes": 0
+},
+"the-varieties-of-religious-experience": {
+"secs": 21,
+"toc": 20,
+"imgs": 0,
+"imgKB": 0,
+"words": 155726,
+"raw": 913560,
+"gz": 337840,
+"start": [
+1,
+0
+],
+"sec": 12.7,
+"toc0": [
+"Preface.",
+"Lecture I. Religion And Neurology.",
+"Lecture II. Circumscription of the Topic.",
+"Lecture III. The Reality Of The Unseen."
+],
+"notes": 0
+},
+"the-life-of-the-fly": {
+"secs": 21,
+"toc": 22,
+"imgs": 0,
+"imgKB": 0,
+"words": 95192,
+"raw": 539671,
+"gz": 206748,
+"start": [
+1,
+0
+],
+"sec": 0.3,
+"toc0": [
+"With Which are Interspersed Some Chapters of Autobiography",
+"Translator's Note",
+"Chapter I. the Harmas",
+"Chapter II. the Anthrax"
+],
+"notes": 0
+},
+"the-life-of-the-spider": {
+"secs": 17,
+"toc": 17,
+"imgs": 0,
+"imgKB": 0,
+"words": 70471,
+"raw": 417384,
+"gz": 153256,
+"start": null,
+"sec": 0.4,
+"toc0": [
+"Chapter I: the Black-bellied Tarantula",
+"Chapter II: the Banded Epeira",
+"Chapter III: the Narbonne Lycosa",
+"Chapter IV: the Narbonne Lycosa: the Burrow"
+],
+"notes": 42
+},
+"social-life-in-the-insect-world": {
+"secs": 22,
+"toc": 50,
+"imgs": 0,
+"imgKB": 0,
+"words": 88869,
+"raw": 525165,
+"gz": 195153,
+"start": [
+0,
+9
+],
+"sec": 0.7,
+"toc0": [
+"J. H. Fabre",
+"Bernard Miall",
+"With 14 Illustrations",
+"Social Life in the Insect World"
+],
+"notes": 10
+},
+"the-motion-of-the-heart": {
+"secs": 33,
+"toc": 37,
+"imgs": 7,
+"imgKB": 448,
+"words": 71165,
+"raw": 881054,
+"gz": 491476,
+"start": [
+4,
+0
+],
+"sec": 2.2,
+"toc0": [
+"The Circulation of the Blood",
+"Editor’s Introduction",
+"Note",
+"To the Most Illustrious and Indomitable Prince Charles King of Great Britain, France, and Ireland Defender of the Faith"
+],
+"notes": 61
+},
+"notes-on-nursing": {
+"secs": 17,
+"toc": 26,
+"imgs": 0,
+"imgKB": 0,
+"words": 43822,
+"raw": 252673,
+"gz": 89775,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"What It Is, and What It Is Not.",
+"Preface.",
+"Ventilation and Warming Health of Houses Petty Management Noise Variety Taking Food What Food? Bed and Bedding Light Cleanliness of Rooms an",
+"Notes on Nursing:"
+],
+"notes": 0
+},
+"mutual-aid": {
+"secs": 10,
+"toc": 23,
+"imgs": 0,
+"imgKB": 0,
+"words": 94840,
+"raw": 573336,
+"gz": 208553,
+"start": [
+1,
+0
+],
+"sec": 0.3,
+"toc0": [
+"Introduction",
+"Chapter I",
+"Mutual Aid Among Animals",
+"Notes:"
+],
+"notes": 0
+},
+"the-life-of-pasteur": {
+"secs": 22,
+"toc": 18,
+"imgs": 0,
+"imgKB": 0,
+"words": 187263,
+"raw": 1143038,
+"gz": 416165,
+"start": [
+3,
+0
+],
+"sec": 2.3,
+"toc0": [
+"Introduction",
+"I.",
+"II.",
+"III."
+],
+"notes": 32
+},
+"the-formation-of-vegetable-mould": {
+"secs": 9,
+"toc": 9,
+"imgs": 10,
+"imgKB": 371,
+"words": 60330,
+"raw": 754977,
+"gz": 419340,
+"start": [
+1,
+0
+],
+"sec": 1.7,
+"toc0": [
+"Introduction.",
+"Chapter I. Habits of Worms.",
+"CHAPTER II. HABITS OF WORMS— continued .",
+"Chapter III. the Amount of Fine Earth Brought Up by Worms to the Surface."
+],
+"notes": 83
+},
+"the-chemical-history-of-a-candle": {
+"secs": 9,
+"toc": 36,
+"imgs": 0,
+"imgKB": 0,
+"words": 41719,
+"raw": 226484,
+"gz": 74362,
+"start": [
+0,
+13
+],
+"sec": 0.1,
+"toc0": [
+"A Course of Lectures Delivered Before a Juvenile Audience at the Royal Institution",
+"William Crookes, F.c.s.",
+"A New Impression, with Illustrations",
+"London"
+],
+"notes": 0
+},
+"mans-place-in-nature": {
+"secs": 2,
+"toc": 2,
+"imgs": 11,
+"imgKB": 535,
+"words": 17151,
+"raw": 651471,
+"gz": 466514,
+"start": null,
+"sec": 1.0,
+"toc0": [
+"1863",
+"On the Natural History of the Man-like Apes"
+],
+"notes": 0
+},
+"the-sceptical-chymist": {
+"secs": 11,
+"toc": 46,
+"imgs": 0,
+"imgKB": 0,
+"words": 88876,
+"raw": 519921,
+"gz": 180169,
+"start": null,
+"sec": 0.3,
+"toc0": [
+"Color title-page images were generously provided by the University of Pennsylvania Schoenberg Center for Electronic Text & Image (http://dew",
+"THE",
+"Sceptical Chymist:",
+"OR    Chymico-physical"
+],
+"notes": 0
+},
+"animal-intelligence": {
+"secs": 38,
+"toc": 74,
+"imgs": 30,
+"imgKB": 303,
+"words": 85872,
+"raw": 850852,
+"gz": 423652,
+"start": [
+1,
+1
+],
+"sec": 2.1,
+"toc0": [
+"Preface",
+"Animal Intelligence",
+"CHAPTER I  The Study of Consciousness and the Study of Behavior",
+"CHAPTER II  Animal Intelligence; an Experimental Study of the Associative Processes in Animals  4"
+],
+"notes": 46
+},
+"the-expression-of-the-emotions": {
+"secs": 17,
+"toc": 18,
+"imgs": 26,
+"imgKB": 2456,
+"words": 108941,
+"raw": 3173616,
+"gz": 2165773,
+"start": [
+2,
+0
+],
+"sec": 17.7,
+"toc0": [
+"With Photographic And Other Illustrations   New York D. Appleton And Company  1899",
+"Detailed Contents.",
+"On the Expression of the Emotions in Man and Animals.",
+"Introduction."
+],
+"notes": 0
+},
+"elements-of-chemistry": {
+"secs": 111,
+"toc": 297,
+"imgs": 26,
+"imgKB": 961,
+"words": 106695,
+"raw": 753131,
+"gz": 210262,
+"start": [
+2,
+3
+],
+"sec": 3.3,
+"toc0": [
+"OF",
+"IN A",
+"New Systematic Order,",
+"Containing All the"
+],
+"notes": 64
+},
+"history-of-chemistry-1": {
+"secs": 14,
+"toc": 15,
+"imgs": 0,
+"imgKB": 0,
+"words": 37336,
+"raw": 240067,
+"gz": 83153,
+"start": [
+1,
+1
+],
+"sec": 0.3,
+"toc0": [
+"Publishers’ Note",
+"History of Chemistry",
+"CHAPTER I  The Chemistry of the Ancients",
+"CHAPTER II  The Chemical Philosophy of the Ancients"
+],
+"notes": 2
+},
+"radio-active-substances": {
+"secs": 47,
+"toc": 54,
+"imgs": 27,
+"imgKB": 580,
+"words": 34956,
+"raw": 830037,
+"gz": 535616,
+"start": [
+3,
+0
+],
+"sec": 6.6,
+"toc0": [
+"Radio-active Substances",
+"Introduction.",
+"Historical.",
+"CHAPTER I.  Radio-activity of Uranium and Thorium. Radio-active Minerals."
+],
+"notes": 0
+},
+"the-outline-of-science": {
+"secs": 98,
+"toc": 343,
+"imgs": 60,
+"imgKB": 786,
+"words": 103794,
+"raw": 636682,
+"gz": 228540,
+"start": null,
+"sec": 19.1,
+"toc0": [
+"A Plain Story Simply Told",
+"In Four Volumes",
+"G. P. PUTNAM'S SONS NEW YORK AND LONDON The Knickerbocker press",
+"Introductory Note"
+],
+"notes": 5
+},
+"the-psychology-of-arithmetic": {
+"secs": 20,
+"toc": 106,
+"imgs": 71,
+"imgKB": 2168,
+"words": 84425,
+"raw": 2865323,
+"gz": 1880936,
+"start": [
+2,
+2
+],
+"sec": 4.4,
+"toc0": [
+"Preface",
+"General Introduction",
+"The Psychology of the Elementary School Subjects",
+"The Psychology of Arithmetic"
+],
+"notes": 26
+},
+"creative-chemistry": {
+"secs": 27,
+"toc": 69,
+"imgs": 40,
+"imgKB": 1546,
+"words": 86576,
+"raw": 2102150,
+"gz": 1426052,
+"start": null,
+"sec": 2.5,
+"toc0": [
+"The Century Books of Useful Science",
+"Descriptive of Recent Achievements in the Chemical Industries",
+"Literary Editor of  The Independent , Associate in Columbia School of Journalism",
+"Author of \"Great American Universities,\" \"Major Prophets of Today,\" \"Six Major Prophets,\" \"On Acylhalogenamine Derivatives and the Beckmann "
+],
+"notes": 3
+},
+"the-foundations-of-science": {
+"secs": 54,
+"toc": 264,
+"imgs": 0,
+"imgKB": 0,
+"words": 196662,
+"raw": 1177478,
+"gz": 371972,
+"start": [
+5,
+0
+],
+"sec": 1.4,
+"toc0": [
+"The Foundations of Science",
+"BY  H. Poincaré",
+"Henri Poincaré",
+"Science and Hypothesis"
+],
+"notes": 17
+},
+"the-sidereal-messenger": {
+"secs": 5,
+"toc": 6,
+"imgs": 19,
+"imgKB": 267,
+"words": 23973,
+"raw": 385141,
+"gz": 231753,
+"start": null,
+"sec": 2.0,
+"toc0": [
+"Prefatory Note.",
+"Introduction.",
+"Sidereal Messenger",
+"Cosmo De’ Medici, the Second,"
+],
+"notes": 30
+},
+"opticks": {
+"secs": 44,
+"toc": 97,
+"imgs": 57,
+"imgKB": 798,
+"words": 100319,
+"raw": 1400472,
+"gz": 822437,
+"start": [
+1,
+8
+],
+"sec": 1.6,
+"toc0": [
+"Sir Isaac Newton's Advertisements",
+"Advertisement I",
+"Advertisement II",
+"Advertisement to this Fourth Edition"
+],
+"notes": 13
+},
+"principles-of-chemistry-1": {
+"secs": 18,
+"toc": 18,
+"imgs": 79,
+"imgKB": 2452,
+"words": 170803,
+"raw": 3701533,
+"gz": 1920967,
+"start": [
+3,
+0
+],
+"sec": 43.4,
+"toc0": [
+"Preface to the English Translation",
+"Author's Preface to the Sixth Russian Edition",
+"Contents of the First Volume",
+"Principles of Chemistry  Introduction"
+],
+"notes": 820
+},
+"the-forces-of-nature": {
+"secs": 11,
+"toc": 11,
+"imgs": 52,
+"imgKB": 667,
+"words": 61472,
+"raw": 1184907,
+"gz": 667400,
+"start": [
+2,
+0
+],
+"sec": 1.8,
+"toc0": [
+"ON THE   Various Forces of Nature  AND  THEIR RELATIONS TO EACH OTHER:",
+"Preface.",
+"Lecture I.  The Force of Gravitation.",
+"Lecture II.  Gravitation—cohesion."
+],
+"notes": 25
+},
+"elements-of-arithmetic": {
+"secs": 25,
+"toc": 28,
+"imgs": 8,
+"imgKB": 34,
+"words": 82256,
+"raw": 715618,
+"gz": 190999,
+"start": [
+1,
+0
+],
+"sec": 6.8,
+"toc0": [
+"Preface.",
+"Book I.",
+"Section I. Numeration.",
+"Section II. Addition and Subtraction."
+],
+"notes": 78
+},
+"the-story-of-the-heavens": {
+"secs": 32,
+"toc": 58,
+"imgs": 50,
+"imgKB": 2191,
+"words": 188711,
+"raw": 3335600,
+"gz": 2075288,
+"start": [
+2,
+0
+],
+"sec": 5.2,
+"toc0": [
+"Preface to Original Edition.",
+"Note to This Edition.",
+"Chapter I.",
+"The Astronomical Observatory."
+],
+"notes": 46
+},
+"flatland": {
+"secs": 23,
+"toc": 34,
+"imgs": 12,
+"imgKB": 153,
+"words": 33675,
+"raw": 356682,
+"gz": 205460,
+"start": [
+1,
+1
+],
+"sec": 0.8,
+"toc0": [
+"Edwin A. Abbott (1838-1926. English scholar, theologian, and writer.)",
+"With Illustrations by the Author, A SQUARE (Edwin A. Abbott)",
+"To The Inhabitants of SPACE IN GENERAL And H. C. IN PARTICULAR This Work is Dedicated By a Humble Native of Flatland In the Hope that Even a",
+"Preface to the Second and Revised Edition, 1884."
+],
+"notes": 0
+},
+"astronomy-for-amateurs": {
+"secs": 14,
+"toc": 25,
+"imgs": 60,
+"imgKB": 2618,
+"words": 63859,
+"raw": 3052360,
+"gz": 2189274,
+"start": [
+2,
+0
+],
+"sec": 16.3,
+"toc0": [
+"Introduction",
+"Chapter I",
+"The Contemplation of the Heavens",
+"Chapter II"
+],
+"notes": 16
+},
+"projective-geometry": {
+"secs": 16,
+"toc": 19,
+"imgs": 51,
+"imgKB": 799,
+"words": 30484,
+"raw": 993624,
+"gz": 686102,
+"start": null,
+"sec": 2.7,
+"toc0": [
+"Chapter I - One-to-one Correspondence",
+"Problems",
+"Chapter II - Relations Between Fundamental Forms in One-to-one Correspondence with Each Other",
+"Problems"
+],
+"notes": 0
+},
+"first-lessons-in-geometry": {
+"secs": 37,
+"toc": 206,
+"imgs": 108,
+"imgKB": 1095,
+"words": 21107,
+"raw": 1261913,
+"gz": 842763,
+"start": null,
+"sec": 7.2,
+"toc0": [
+"Preface.",
+"To the Professional Reader.",
+"Part First.",
+"Lesson First."
+],
+"notes": 0
+},
+"the-histories-herodotus-1": {
+"secs": 17,
+"toc": 14,
+"imgs": 0,
+"imgKB": 0,
+"words": 163218,
+"raw": 902114,
+"gz": 307149,
+"start": [
+1,
+5
+],
+"sec": 1.2,
+"toc0": [
+"The History of Herodotus",
+"In Two Volumes  Vol. I",
+"{e Herodotou diathesis en apasin epieikes, kai tois men agathois sunedomene, tois de kakois sunalgousa}.—Dion. Halic.  {monos 'Erodotos 'Ome",
+"Preface"
+],
+"notes": 0
+},
+"the-peloponnesian-war": {
+"secs": 26,
+"toc": 34,
+"imgs": 0,
+"imgKB": 0,
+"words": 204547,
+"raw": 1184364,
+"gz": 398620,
+"start": null,
+"sec": 0.5,
+"toc0": [
+"Book I",
+"Chapter I",
+"Chapter II",
+"Chapter III"
+],
+"notes": 0
+},
+"decline-and-fall-1": {
+"secs": 57,
+"toc": 62,
+"imgs": 0,
+"imgKB": 0,
+"words": 268150,
+"raw": 1635918,
+"gz": 585179,
+"start": [
+5,
+0
+],
+"sec": 1.8,
+"toc0": [
+"History of the Decline and Fall of the Roman Empire",
+"With notes by the Rev. H. H. Milman",
+"Vol. 1",
+"1782 (Written), 1845 (Revised)"
+],
+"notes": 0
+},
+"plutarchs-lives-1": {
+"secs": 23,
+"toc": 30,
+"imgs": 0,
+"imgKB": 0,
+"words": 183390,
+"raw": 1063484,
+"gz": 380203,
+"start": null,
+"sec": 0.8,
+"toc0": [
+"With",
+"Notes and a Life of Plutarch .",
+"Aubrey Stewart, M.a.,",
+"And the Late"
+],
+"notes": 42
+},
+"a-tangled-tale": {
+"secs": 22,
+"toc": 35,
+"imgs": 10,
+"imgKB": 260,
+"words": 28259,
+"raw": 391134,
+"gz": 232586,
+"start": null,
+"sec": 2.6,
+"toc0": [
+"To My Pupil.",
+"Preface.",
+"Knot I.",
+"Excelsior."
+],
+"notes": 2
+},
+"travels-of-marco-polo-2": {
+"secs": 34,
+"toc": 323,
+"imgs": 0,
+"imgKB": 0,
+"words": 330418,
+"raw": 2499707,
+"gz": 920438,
+"start": [
+2,
+0
+],
+"sec": 25.4,
+"toc0": [
+"Prefatory Material",
+"Contents of Vol. II.",
+"Synopsis of Contents.",
+"Explanatory List of Illustrations to Volume II."
+],
+"notes": 678
+},
+"travels-in-central-asia": {
+"secs": 47,
+"toc": 308,
+"imgs": 0,
+"imgKB": 0,
+"words": 133808,
+"raw": 832342,
+"gz": 305976,
+"start": [
+1,
+0
+],
+"sec": 0.8,
+"toc0": [
+"London Printed by Spottiswoode and Co. New-street Square",
+"London  John Murray, Albemarle Street  1864",
+"TO  MAJOR-GENERAL  SIR HENRY RAWLINSON, K.C.B.  THE INVESTIGATOR OF THE ANCIENT HISTORY OF THE EAST, AND YIELDING TO NONE IN HIS KNOWLEDGE O",
+"Preface."
+],
+"notes": 0
+},
+"travels-into-bokhara-1": {
+"secs": 14,
+"toc": 16,
+"imgs": 0,
+"imgKB": 0,
+"words": 83297,
+"raw": 482629,
+"gz": 179555,
+"start": [
+2,
+2
+],
+"sec": 0.4,
+"toc0": [
+"To the Reader.",
+"Advertisement Regarding the Map of Central Asia and the Indus.",
+"Preface.",
+"Contents of the First Volume."
+],
+"notes": 31
+},
+"travels-into-bokhara-2": {
+"secs": 33,
+"toc": 41,
+"imgs": 0,
+"imgKB": 0,
+"words": 101993,
+"raw": 614359,
+"gz": 218482,
+"start": [
+0,
+21
+],
+"sec": 0.9,
+"toc0": [
+"TRAVELS INTO BOKHARA;  &c. &c.",
+"Contents of the Second Volume.",
+"Narrative.",
+"Chapter XII. Journey in the Desert of the Toorkmuns."
+],
+"notes": 47
+},
+"travels-into-bokhara-3": {
+"secs": 29,
+"toc": 31,
+"imgs": 0,
+"imgKB": 0,
+"words": 73678,
+"raw": 435624,
+"gz": 155505,
+"start": [
+1,
+2
+],
+"sec": 0.4,
+"toc0": [
+"TRAVELS INTO BOKHARA,  &c. &c.",
+"Introduction.",
+"Contents of the Third Volume.",
+"Chapter I."
+],
+"notes": 37
+},
+"the-golden-bough": {
+"secs": 72,
+"toc": 205,
+"imgs": 0,
+"imgKB": 0,
+"words": 409105,
+"raw": 2297309,
+"gz": 809378,
+"start": null,
+"sec": 0.8,
+"toc0": [
+"Preface",
+"I. The King of the Wood",
+"1. Diana and Virbius",
+"2. Artemis and Hippolytus"
+],
+"notes": 0
+},
+"the-wealth-of-nations": {
+"secs": 58,
+"toc": 60,
+"imgs": 0,
+"imgKB": 0,
+"words": 380597,
+"raw": 2228340,
+"gz": 650284,
+"start": [
+1,
+0
+],
+"sec": 0.6,
+"toc0": [
+"Introduction and Plan of the Work.",
+"Book I. of the Causes of Improvement in the Productive Powers of Labour, and of the Order According to Which Its Produce Is Naturally Distri",
+"Chapter I. of the Division of Labour.",
+"Chapter II. of the Principle Which Gives Occasion to the Division of Labour."
+],
+"notes": 0
+},
+"the-communist-manifesto": {
+"secs": 6,
+"toc": 7,
+"imgs": 0,
+"imgKB": 0,
+"words": 11260,
+"raw": 73406,
+"gz": 24436,
+"start": null,
+"sec": 0.0,
+"toc0": [
+"I. Bourgeois and Proletarians",
+"II. Proletarians and Communists",
+"III. Socialist and Communist Literature",
+"1. Reactionary Socialism"
+],
+"notes": 0
+},
+"travels-of-marco-polo-1": {
+"secs": 28,
+"toc": 145,
+"imgs": 0,
+"imgKB": 0,
+"words": 306375,
+"raw": 2454634,
+"gz": 918466,
+"start": [
+13,
+5
+],
+"sec": 29.6,
+"toc0": [
+"Dedication.",
+"Contents of Vol. I.",
+"Note by Miss Yule.",
+"Preface to Third Edition."
+],
+"notes": 883
+},
+"democracy-in-america-1": {
+"secs": 45,
+"toc": 67,
+"imgs": 0,
+"imgKB": 0,
+"words": 168208,
+"raw": 1008245,
+"gz": 327657,
+"start": [
+0,
+4
+],
+"sec": 0.4,
+"toc0": [
+"Translated by Henry Reeve, Esq.",
+"Book One",
+"Introductory Chapter",
+"Chapter I: Exterior Form Of North America"
+],
+"notes": 0
+},
+"narrative-of-frederick-douglass": {
+"secs": 15,
+"toc": 15,
+"imgs": 0,
+"imgKB": 0,
+"words": 40582,
+"raw": 228722,
+"gz": 83525,
+"start": [
+3,
+0
+],
+"sec": 0.2,
+"toc0": [
+"Preface",
+"Letter from Wendell Phillips, Esq.",
+"Frederick Douglass.",
+"Chapter I"
+],
+"notes": 4
+},
+"up-from-slavery": {
+"secs": 18,
+"toc": 20,
+"imgs": 0,
+"imgKB": 0,
+"words": 76539,
+"raw": 425323,
+"gz": 145161,
+"start": [
+1,
+1
+],
+"sec": 0.3,
+"toc0": [
+"Preface",
+"Introduction",
+"Up from Slavery",
+"Chapter I. A Slave Among Slaves"
+],
+"notes": 0
+},
+"a-vindication-of-the-rights-of-woman": {
+"secs": 6,
+"toc": 58,
+"imgs": 0,
+"imgKB": 0,
+"words": 86449,
+"raw": 515231,
+"gz": 186503,
+"start": [
+0,
+1
+],
+"sec": 0.4,
+"toc0": [
+"Introduction.",
+"Chapter 1. the Rights and Involved Duties of Mankind Considered.",
+"Chapter 2. the Prevailing Opinion of a Sexual Character Discussed.",
+"Chapter 3. the Same Subject Continued."
+],
+"notes": 0
+},
+"the-subjection-of-women": {
+"secs": 4,
+"toc": 4,
+"imgs": 0,
+"imgKB": 0,
+"words": 43625,
+"raw": 255371,
+"gz": 89116,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Chapter I.",
+"Chapter II.",
+"Chapter III.",
+"Chapter IV."
+],
+"notes": 3
+},
+"the-federalist-papers": {
+"secs": 85,
+"toc": 170,
+"imgs": 0,
+"imgKB": 0,
+"words": 192336,
+"raw": 1170882,
+"gz": 373525,
+"start": null,
+"sec": 0.5,
+"toc0": [
+"FEDERALIST No. 1. General Introduction",
+"For the Independent Journal. Saturday, October 27, 1787",
+"FEDERALIST No. 2. Concerning Dangers from Foreign Force and Influence",
+"For the Independent Journal. Wednesday, October 31, 1787"
+],
+"notes": 0
+},
+"common-sense": {
+"secs": 7,
+"toc": 10,
+"imgs": 0,
+"imgKB": 0,
+"words": 21917,
+"raw": 131482,
+"gz": 47952,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Subjects",
+"Common Sense",
+"By Thomas Paine",
+"Introduction."
+],
+"notes": 0
+},
+"the-theory-of-the-leisure-class": {
+"secs": 14,
+"toc": 14,
+"imgs": 0,
+"imgKB": 0,
+"words": 105356,
+"raw": 646339,
+"gz": 199572,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"Chapter One ~~ Introductory",
+"Chapter Two ~~ Pecuniary Emulation",
+"Chapter Three ~~ Conspicuous Leisure",
+"Chapter Four ~~ Conspicuous Consumption"
+],
+"notes": 0
+},
+"an-essay-on-population": {
+"secs": 20,
+"toc": 21,
+"imgs": 0,
+"imgKB": 0,
+"words": 54338,
+"raw": 322131,
+"gz": 103086,
+"start": [
+1,
+0
+],
+"sec": 0.1,
+"toc0": [
+"1798",
+"Preface",
+"Chapter 1",
+"Chapter 2"
+],
+"notes": 0
+},
+"the-economic-consequences-of-the-peace": {
+"secs": 9,
+"toc": 37,
+"imgs": 0,
+"imgKB": 0,
+"words": 59711,
+"raw": 444647,
+"gz": 150547,
+"start": [
+0,
+8
+],
+"sec": 1.3,
+"toc0": [
+"Fellow of King's College, Cambridge",
+"New York Harcourt, Brace and Howe 1920",
+"Preface",
+"The Economic Consequences of the Peace"
+],
+"notes": 168
+},
+"autobiography-of-benjamin-franklin": {
+"secs": 8,
+"toc": 54,
+"imgs": 0,
+"imgKB": 0,
+"words": 68866,
+"raw": 427804,
+"gz": 154863,
+"start": null,
+"sec": 1.0,
+"toc0": [
+"Franklin Arms",
+"Franklin Seal",
+"A u t o b i o g r a p h y",
+"OF"
+],
+"notes": 119
+},
+"the-elements-of-style": {
+"secs": 21,
+"toc": 30,
+"imgs": 0,
+"imgKB": 0,
+"words": 13630,
+"raw": 95528,
+"gz": 32348,
+"start": null,
+"sec": 0.2,
+"toc0": [
+"I. Introductory",
+"II. Elementary Rules of Usage",
+"1. Form the possessive singular of nouns by adding 's.",
+"2. In a series of three or more terms with a single conjunction, use a comma after each term except the last."
+],
+"notes": 0
+},
+"how-to-live-on-24-hours-a-day": {
+"secs": 13,
+"toc": 26,
+"imgs": 0,
+"imgKB": 0,
+"words": 12781,
+"raw": 72696,
+"gz": 27690,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"How to Live on Twenty-Four Hours a Day",
+"Preface to This Edition",
+"I",
+"The Daily Miracle"
+],
+"notes": 0
+},
+"as-a-man-thinketh": {
+"secs": 7,
+"toc": 12,
+"imgs": 0,
+"imgKB": 0,
+"words": 7552,
+"raw": 46639,
+"gz": 17130,
+"start": null,
+"sec": 0.1,
+"toc0": [
+"Author of \"From Passion to Peace\"",
+"Authorized Edition  New York",
+"Thought and Character Effect of Thought on Circumstances Effect of Thought on Health and the Body Thought and Purpose the Thought-factor in ",
+"Foreword"
+],
+"notes": 0
+},
+"self-help": {
+"secs": 16,
+"toc": 15,
+"imgs": 0,
+"imgKB": 0,
+"words": 138026,
+"raw": 831474,
+"gz": 305658,
+"start": [
+2,
+0
+],
+"sec": 0.6,
+"toc0": [
+"Preface.",
+"Introduction to the First Edition.",
+"CHAPTER I.  Self-Help—National and Individual .",
+"CHAPTER II.  Leaders of Industry—Inventors and Producers ."
+],
+"notes": 37
+},
+"the-art-of-public-speaking": {
+"secs": 72,
+"toc": 167,
+"imgs": 0,
+"imgKB": 0,
+"words": 158455,
+"raw": 984808,
+"gz": 361666,
+"start": [
+1,
+5
+],
+"sec": 1.8,
+"toc0": [
+"J. Berg Esenwein",
+"Author of",
+"\"How to Attract and Hold an Audience,\"",
+"\"Writing the Short-story,\""
+],
+"notes": 41
+},
+"the-canterbury-puzzles": {
+"secs": 150,
+"toc": 250,
+"imgs": 160,
+"imgKB": 2811,
+"words": 57651,
+"raw": 3237687,
+"gz": 2361490,
+"start": null,
+"sec": 11.2,
+"toc0": [
+"The Canterbury Puzzles",
+"The Canterbury Puzzles",
+"And Other Curious Problems",
+"BY"
+],
+"notes": 2
+},
+"newtons-principia": {
+"secs": 45,
+"toc": 45,
+"imgs": 273,
+"imgKB": 1584,
+"words": 277682,
+"raw": 3483707,
+"gz": 1679626,
+"start": [
+5,
+0
+],
+"sec": 6.2,
+"toc0": [
+"The Mathematical Principles of Natural Philosophy,",
+"Dedication.",
+"Introduction to the American Edition.",
+"Life of  Sir Isaac Newton."
+],
+"notes": 2
+},
+"symbolic-logic": {
+"secs": 15,
+"toc": 348,
+"imgs": 391,
+"imgKB": 129,
+"words": 61188,
+"raw": 642388,
+"gz": 177423,
+"start": [
+0,
+1
+],
+"sec": 8.1,
+"toc0": [
+"pg_vSYMBOLIC LOGIC",
+"Part I",
+"Elementary",
+"BY"
+],
+"notes": 0
+},
+"amusements-in-mathematics": {
+"secs": 45,
+"toc": 41,
+"imgs": 490,
+"imgKB": 6234,
+"words": 158735,
+"raw": 7382121,
+"gz": 5277162,
+"start": null,
+"sec": 27.2,
+"toc0": [
+"Preface",
+"Amusements in Mathematics.",
+"Arithmetical and Algebraical Problems.",
+"Money Puzzles."
+],
+"notes": 0
+},
+"montessori-own-handbook": {
+"secs": 17,
+"toc": 18,
+"imgs": 47,
+"imgKB": 1673,
+"words": 24648,
+"raw": 1840803,
+"gz": 1351581,
+"start": null,
+"sec": 189.5,
+"toc0": [
+"Maria Montessori",
+"Note by the Author",
+"Preface",
+"Dr. Montessori’s Own Handbook"
+],
+"notes": 2
+}
+}
